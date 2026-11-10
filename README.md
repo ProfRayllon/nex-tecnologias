@@ -106,6 +106,12 @@ Se o SAVA estiver em outra VPS, nada disso é preciso: ele segue com o próprio 
 
 ### Atualizando
 
+É automático: a VPS confere o GitHub a cada minuto e, se a `main` da NEX ou da Jornada SAVA tiver
+commit novo, baixa e reconstrói (`deploy/auto-deploy.sh`, instalado em `/usr/local/bin/auto-deploy`
+com cron em `/etc/cron.d/auto-deploy`). Log: `tail -f /var/log/auto-deploy.log`.
+
+Manualmente, se precisar:
+
 ```bash
 cd /opt/nex && git pull && docker compose up -d --build
 ```
