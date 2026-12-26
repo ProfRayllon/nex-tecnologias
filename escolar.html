@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestão Escolar | NEX Tecnologias</title>
+  <meta name="description" content="Sistema de gestão escolar da NEX: matrícula, turmas, diário de classe, notas, frequência, boletim, indicadores para a direção e acesso para pais e alunos pelo celular.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/style.css?v=16">
+  <link rel="stylesheet" href="/assets/css/ava-tela.css?v=1">
+  <link rel="stylesheet" href="/assets/css/ava.css?v=7">
+  <link rel="stylesheet" href="/assets/css/solucoes.css?v=1">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="/" class="logo" aria-label="NEX Tecnologias - página inicial">
+        <img class="logo__mark" src="/assets/img/nex-simbolo-clara-128.png" alt="" width="38" height="38">
+        <span class="logo__text">NEX<small>Tecnologias</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="/" class="nav__link">Início</a>
+        <div class="nav__drop">
+          <a href="/#solucoes" class="nav__link is-current">Soluções <svg class="nav__chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="nav__menu">
+            <a href="/solucoes/ava" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span><span><b>AVA Institucional</b><small>Cursos, acompanhamento e certificados com a sua marca</small></span></a>
+            <a href="/solucoes/crm" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><span><b>CRM</b><small>Funil de vendas, atendimento e relacionamento</small></span></a>
+            <a href="/solucoes/gestao-escolar" class="nav__sub is-current" aria-current="page"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span><span><b>Gestão Escolar</b><small>Matrícula, diário, notas e app para as famílias</small></span></a>
+            <a href="/#sob-medida" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17"/></svg></span><span><b>Sistemas sob medida</b><small>Software, integrações e APIs para o seu processo</small></span></a>
+          </div>
+        </div>
+        <a href="#perfis" class="nav__link">Na prática</a>
+        <a href="#recursos" class="nav__link">Recursos</a>
+        <a href="#integracao" class="nav__link">Com o AVA</a>
+        <a href="#faq" class="nav__link">Dúvidas</a>
+        <a href="#contato" class="btn btn--primary btn--sm nav__cta">Solicitar demonstração
+          <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="av-progress" aria-hidden="true"><i id="av-progress"></i></div>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="av-hero" id="inicio">
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container av-hero__inner">
+        <div class="av-hero__content">
+          <nav class="av-crumb reveal" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/#solucoes">Soluções</a><span>/</span><b>Gestão Escolar</b></nav>
+          <span class="eyebrow reveal">Sistema de gestão escolar</span>
+          <h1 class="av-hero__title reveal">A escola inteira em um só sistema. <span class="text-grad">E a família por perto.</span></h1>
+          <p class="av-hero__text reveal">Matrícula, turmas, <b>diário de classe, notas e frequência</b>, com indicadores para a direção e acesso pelo celular para pais e alunos acompanharem tudo.</p>
+          <div class="hero__actions reveal">
+            <a href="#contato" class="btn btn--primary">Solicitar demonstração <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a href="#perfis" class="btn btn--outline">Ver por dentro</a>
+          </div>
+          <ul class="av-trust reveal">
+            <li><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Acesso para as famílias</li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>Escola ou rede inteira</li>
+            <li><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Dados protegidos (LGPD)</li>
+          </ul>
+        </div>
+
+        <!-- Diário no computador + família no celular -->
+        <div class="sx reveal" id="sx" aria-hidden="true">
+          <div class="hx__tilt">
+            <div class="win">
+              <div class="win__bar"><i></i><i></i><i></i><span class="win__url"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>escola.suaescola.com.br/diario</span></div>
+              <div class="ui">
+                <aside class="ui__side">
+                  <span class="brand brand--light"><b><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></b>Colégio Horizonte</span>
+                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Painel</span>
+                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Alunos</span>
+                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg>Turmas</span>
+                  <span class="ui__nav is-on"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Diário</span>
+                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Boletins</span>
+                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg>Comunicados</span>
+                </aside>
+                <div class="ui__main">
+                  <div class="ui__head"><div><small>Diário de classe</small><b>8º ano A · Matemática</b></div><span class="ui__chip">3º bimestre</span><img class="ui__me" src="/assets/img/ava/avatar-rafael.webp" alt=""></div>
+                  <div class="cls">
+                    <div class="is-on"><b>8º ano A</b><small>Matemática · 32 alunos</small></div>
+                    <div><b>8º ano B</b><small>Matemática · 30 alunos</small></div>
+                  </div>
+                  <div class="card">
+                    <div class="gt gt--4 gt--h"><span>Aluno</span><span>P1</span><span>P2</span><span>Média</span></div>
+                    <div class="gt gt--4"><span><img src="/assets/img/ava/avatar-julia.webp" alt="">Júlia Lima</span><b>8,0</b><b class="edit">8,5</b><b>8,5</b></div>
+                    <div class="gt gt--4"><span><img src="/assets/img/ava/avatar-carlos.webp" alt="">Carlos Mendes</span><b class="low">5,5</b><b>6,0</b><b class="low">6,2</b></div>
+                    <div class="gt gt--4"><span><img src="/assets/img/ava/avatar-livia.webp" alt="">Lívia Martins</span><b>9,5</b><b>9,0</b><b>9,5</b></div>
+                    <div class="gt gt--4"><span><img src="/assets/img/ava/avatar-marina.webp" alt="">Marina Souza</span><b>7,0</b><b>7,5</b><b>7,5</b></div>
+                    <div class="gt gt--4"><span><img src="/assets/img/ava/avatar-rafael.webp" alt="">Rafael Pinto</span><b>6,5</b><b>7,0</b><b>7,3</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="ph">
+              <div class="ph__screen">
+                <div class="ph__status"><span>9:41</span><span class="ph__sys"><svg viewBox="0 0 18 12"><path d="M1 11h2V8H1zM5 11h2V6H5zM9 11h2V3.5H9zM13 11h2V1h-2z"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0zM3.2 6.6a6.8 6.8 0 0 1 9.6 0l-1.2 1.2a5.1 5.1 0 0 0-7.2 0zM.8 4.2a10.2 10.2 0 0 1 14.4 0L14 5.4a8.5 8.5 0 0 0-12 0z"/></svg><i class="ph__bat"></i></span></div>
+                <div class="ph__top"><span class="brand brand--sm"><b><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></b>Colégio Horizonte</span><img src="/assets/img/ava/avatar-ana.webp" alt=""></div>
+                <div class="pa">
+                  <div class="pa__kid"><img src="/assets/img/ava/avatar-julia.webp" alt=""><div><b>Júlia Lima</b><small>8º ano A · Manhã</small></div></div>
+                  <div class="pa__row">
+                    <div class="pa__stat"><small>Média geral</small><b>8,4</b><em>▲ 0,6</em></div>
+                    <div class="pa__stat"><small>Frequência</small><b>96%</b><em>Em dia</em></div>
+                  </div>
+                  <b class="pa__sub">Hoje</b>
+                  <div class="pa__item"><span><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></span><div><b>Nota lançada: Matemática</b><small>Prova 2 · 8,5</small></div></div>
+                  <div class="pa__item"><span class="a"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/></svg></span><div><b>Reunião de pais</b><small>Sexta, 19h · confirmar</small></div></div>
+                  <div class="pa__item"><span><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/></svg></span><div><b>Tarefa de Ciências</b><small>Entrega na quinta</small></div></div>
+                </div>
+                <div class="ph__nav"><span class="is-on"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</span><span><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Notas</span><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Agenda</span><span><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Avisos</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="fl fl--a"><span class="fl__ico fl__ico--green"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></span><div><b>Notas publicadas</b><small>Responsáveis avisados no celular</small></div></div>
+          <div class="fl fl--b"><span class="fl__ico fl__ico--red"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></span><div><b>Alerta de frequência</b><small>Carlos: 3 faltas seguidas</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROPOSTA ========== -->
+    <section class="section av-vs" id="proposta">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">A proposta</span>
+          <h2 class="section__title">Menos papel e planilha. <span class="text-blue">Mais tempo para ensinar.</span></h2>
+          <p class="section__sub">Secretaria, professores, coordenação e famílias usando a mesma informação, atualizada no momento em que acontece.</p>
+        </div>
+        <div class="vs reveal">
+          <div class="vs__col vs__col--old">
+            <span class="vs__tag">Sem sistema</span>
+            <ul>
+              <li>Diário em papel e notas em planilhas soltas</li>
+              <li>Boletim montado à mão no fim do bimestre</li>
+              <li>Os pais só descobrem as notas na reunião</li>
+              <li>A secretaria refaz cadastros todo ano</li>
+              <li>A direção não tem números para decidir</li>
+            </ul>
+          </div>
+          <div class="vs__mid" aria-hidden="true"><span>vs</span></div>
+          <div class="vs__col vs__col--new">
+            <span class="vs__tag">Com a Gestão Escolar da NEX</span>
+            <ul>
+              <li><b>Diário on-line:</b> chamada e notas no computador ou no celular</li>
+              <li><b>Boletim automático,</b> com médias e recuperação</li>
+              <li><b>Pais acompanham</b> notas, faltas e avisos pelo celular</li>
+              <li><b>Cadastro único</b> do aluno, da matrícula à formatura</li>
+              <li><b>Indicadores</b> de desempenho e frequência em tempo real</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PERFIS ========== -->
+    <section class="section av-roles" id="perfis">
+      <div class="container">
+        <div class="section__head section__head--split reveal">
+          <div>
+            <span class="eyebrow">Na prática</span>
+            <h2 class="section__title">Cada pessoa da escola vê <span class="text-blue">o que precisa</span></h2>
+          </div>
+          <p class="section__sub">Escolha um perfil e veja a tela que ele recebe.</p>
+        </div>
+
+        <div class="roles av-tabs reveal">
+          <div class="roles__list" role="tablist" aria-label="Perfis de acesso">
+            <button class="role-btn is-active" role="tab" aria-selected="true" aria-controls="ge-sec" id="geb-sec"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Secretaria</button>
+            <button class="role-btn" role="tab" aria-selected="false" aria-controls="ge-prof" id="geb-prof" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Professor</button>
+            <button class="role-btn" role="tab" aria-selected="false" aria-controls="ge-coord" id="geb-coord" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg>Coordenação e direção</button>
+            <button class="role-btn" role="tab" aria-selected="false" aria-controls="ge-pais" id="geb-pais" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>Pais e responsáveis</button>
+            <button class="role-btn" role="tab" aria-selected="false" aria-controls="ge-aluno" id="geb-aluno" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg>Aluno</button>
+          </div>
+
+          <!-- Secretaria -->
+          <div class="roles__panel is-active" role="tabpanel" id="ge-sec" aria-labelledby="geb-sec">
+            <div class="roles__text">
+              <h3>Secretaria</h3>
+              <p>Matrícula, rematrícula, turmas e documentos em poucos cliques. Declaração e histórico saem prontos para imprimir ou enviar.</p>
+              <ul class="tags"><li>Matrícula on-line</li><li>Ficha única do aluno</li><li>Documentos automáticos</li></ul>
+            </div>
+            <div class="win" aria-hidden="true">
+              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">escola.suaescola.com.br/secretaria</span></div>
+              <div class="ui ui--full">
+                <div class="ui__main">
+                  <div class="ui__head"><div><small>Secretaria</small><b>Matrículas 2027</b></div><span class="ui__chip">412 de 450 vagas</span><img class="ui__me" src="/assets/img/ava/avatar-marina.webp" alt=""></div>
+                  <div class="kpis">
+                    <div class="kpi"><small>Matrículas</small><b>412</b><em>▲ 38 na semana</em></div>
+                    <div class="kpi"><small>Rematrícula</small><b>88%</b><em>▲ 5 p.p.</em></div>
+                    <div class="kpi"><small>Documentos pendentes</small><b>23</b><em>▼ 11</em></div>
+                    <div class="kpi"><small>Turmas abertas</small><b>16</b><em>3 turnos</em></div>
+                  </div>
+                  <div class="ui__grid">
+                    <div class="card">
+                      <div class="card__h"><b>Ficha do aluno</b><span class="st st--ok">Matriculada</span></div>
+                      <div class="fic"><img src="/assets/img/ava/avatar-julia.webp" alt=""><div><b>Júlia Lima</b><small>Matrícula 2027-0148 · 8º ano A · Manhã</small></div></div>
+                      <div class="dl">
+                        <div><small>Responsável</small><b>Ana Lima (mãe)</b></div>
+                        <div><small>Contato</small><b>(00) 00000-0000</b></div>
+                        <div><small>Nascimento</small><b>14/03/2013</b></div>
+                        <div><small>Ingresso</small><b>2022 · 3º ano</b></div>
+                      </div>
+                    </div>
+                    <div class="card">
+                      <div class="card__h"><b>Emitir documento</b></div>
+                      <div class="doc"><span class="file file--pdf">PDF</span><span>Declaração de matrícula</span><span class="ui__link">Gerar</span></div>
+                      <div class="doc"><span class="file file--pdf">PDF</span><span>Histórico escolar</span><span class="ui__link">Gerar</span></div>
+                      <div class="doc"><span class="file file--doc">DOC</span><span>Boletim do 2º bimestre</span><span class="ui__link">Gerar</span></div>
+                      <div class="doc"><span class="file file--pdf">PDF</span><span>Transferência</span><span class="ui__link">Gerar</span></div>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card__h"><b>Ocupação das turmas</b><span class="ui__link">Abrir turma</span></div>
+                    <div class="hb"><span>6º A · Manhã</span><i style="--p:100%" class="is-me"></i><b>32/32</b></div>
+                    <div class="hb"><span>7º B · Tarde</span><i style="--p:87%"></i><b>28/32</b></div>
+                    <div class="hb"><span>8º A · Manhã</span><i style="--p:94%"></i><b>30/32</b></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professor -->
+          <div class="roles__panel" role="tabpanel" id="ge-prof" aria-labelledby="geb-prof" hidden>
+            <div class="roles__text">
+              <h3>Professor</h3>
+              <p>Faz a chamada e lança as notas do celular, em sala. As médias são calculadas sozinhas, do jeito que a escola define.</p>
+              <ul class="tags"><li>Chamada em segundos</li><li>Notas e médias</li><li>Conteúdo da aula</li></ul>
+            </div>
+            <div class="win" aria-hidden="true">
+              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">escola.suaescola.com.br/diario/8a</span></div>
+              <div class="ui ui--full">
+                <div class="ui__main">
+                  <div class="ui__head"><div><small>Diário de classe</small><b>8º ano A · Matemática</b></div><span class="pill pill--live"><span class="dot"></span>Aula de hoje</span><img class="ui__me" src="/assets/img/ava/avatar-rafael.webp" alt=""></div>
+                  <div class="ui__grid ui__grid--even">
+                    <div class="card">
+                      <div class="card__h"><b>Chamada · 26/11</b><small>30 presentes · 2 faltas</small></div>
+                      <div class="stu"><img src="/assets/img/ava/avatar-julia.webp" alt=""><div><b>Júlia Lima</b></div><span class="pres">P</span></div>
+                      <div class="stu"><img src="/assets/img/ava/avatar-carlos.webp" alt=""><div><b>Carlos Mendes</b></div><span class="pres pres--f">F</span></div>
+                      <div class="stu"><img src="/assets/img/ava/avatar-livia.webp" alt=""><div><b>Lívia Martins</b></div><span class="pres">P</span></div>
+                      <div class="stu"><img src="/assets/img/ava/avatar-marina.webp" alt=""><div><b>Marina Souza</b></div><span class="pres pres--j">J</span></div>
+                      <div class="stu"><img src="/assets/img/ava/avatar-rafael.webp" alt=""><div><b>Rafael Pinto</b></div><span class="pres">P</span></div>
+                    </div>
+                    <div class="card">
+                      <div class="card__h"><b>Lançar notas · Prova 2</b><span class="solid-btn solid-btn--sm">Publicar</span></div>
+                      <div class="gt gt--4 gt--h"><span>Aluno</span><span>Nota</span><span>Peso</span><span>Média</span></div>
+                      <div class="gt gt--4"><span>Júlia Lima</span><b class="edit">8,5</b><span>2</span><b>8,5</b></div>
+                      <div class="gt gt--4"><span>Carlos Mendes</span><b>6,0</b><span>2</span><b class="low">6,2</b></div>
+                      <div class="gt gt--4"><span>Lívia Martins</span><b>9,0</b><span>2</span><b>9,5</b></div>
+                      <div class="gt gt--4"><span>Marina Souza</span><b>7,5</b><span>2</span><b>7,5</b></div>
+                      <div class="gt gt--4"><span>Rafael Pinto</span><b>7,0</b><span>2</span><b>7,3</b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coordenação -->
+          <div class="roles__panel" role="tabpanel" id="ge-coord" aria-labelledby="geb-coord" hidden>
+            <div class="roles__text">
+              <h3>Coordenação e direção</h3>
+              <p>Desempenho e frequência por turma e disciplina, com alerta dos alunos que precisam de atenção antes do fim do bimestre.</p>
+              <ul class="tags"><li>Painel da escola</li><li>Alertas de risco</li><li>Escola ou rede</li></ul>
+            </div>
+            <div class="win" aria-hidden="true">
+              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">escola.suaescola.com.br/indicadores</span></div>
+              <div class="ui ui--full">
+                <div class="ui__main">
+                  <div class="ui__head"><div><small>Indicadores</small><b>Colégio Horizonte · 3º bimestre</b></div><span class="ui__chip">Todas as turmas</span><img class="ui__me" src="/assets/img/ava/avatar-ana.webp" alt=""></div>
+                  <div class="kpis">
+                    <div class="kpi"><small>Alunos</small><b>1.180</b><em>16 turmas</em></div>
+                    <div class="kpi"><small>Média geral</small><b>7,6</b><em>▲ 0,3</em></div>
+                    <div class="kpi"><small>Frequência</small><b>93%</b><em>▲ 2 p.p.</em></div>
+                    <div class="kpi kpi--live"><small>Precisam de atenção</small><b>27</b><em><span class="dot"></span>ao vivo</em></div>
+                  </div>
+                  <div class="ui__grid ui__grid--even">
+                    <div class="card">
+                      <div class="card__h"><b>Média por turma</b></div>
+                      <div class="hb"><span>9º ano A</span><i style="--p:84%" class="is-me"></i><b>8,4</b></div>
+                      <div class="hb"><span>8º ano A</span><i style="--p:79%"></i><b>7,9</b></div>
+                      <div class="hb hb--avg"><span>Média da escola</span><i style="--p:76%"></i><b>7,6</b></div>
+                      <div class="hb"><span>7º ano B</span><i style="--p:71%"></i><b>7,1</b></div>
+                      <div class="hb"><span>6º ano A</span><i style="--p:64%"></i><b>6,4</b></div>
+                    </div>
+                    <div class="card">
+                      <div class="card__h"><b>Frequência na semana</b><small>% de presença</small></div>
+                      <div class="heat">
+                        <span></span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span>
+                        <span>6º A</span><i style="--a:.9"></i><i style="--a:.8"></i><i class="w"></i><i style="--a:.85"></i><i style="--a:.7"></i>
+                        <span>7º B</span><i style="--a:.95"></i><i style="--a:.9"></i><i style="--a:.85"></i><i style="--a:.9"></i><i style="--a:.6"></i>
+                        <span>8º A</span><i style="--a:.95"></i><i style="--a:.95"></i><i style="--a:.9"></i><i style="--a:.95"></i><i style="--a:.8"></i>
+                        <span>9º A</span><i style="--a:.9"></i><i style="--a:.95"></i><i style="--a:.95"></i><i class="w"></i><i style="--a:.85"></i>
+                      </div>
+                      <ul class="legend" style="margin-top:10px"><li><i></i>Presença alta</li><li><i class="c5"></i>Abaixo de 80%</li></ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pais -->
+          <div class="roles__panel" role="tabpanel" id="ge-pais" aria-labelledby="geb-pais" hidden>
+            <div class="roles__text">
+              <h3>Pais e responsáveis</h3>
+              <p>Notas, faltas, tarefas e comunicados da escola no celular, assim que são lançados. Sem esperar a reunião.</p>
+              <ul class="tags"><li>Boletim no celular</li><li>Aviso de falta</li><li>Comunicados com confirmação</li></ul>
+            </div>
+            <div class="phs" aria-hidden="true">
+              <div class="ph">
+                <div class="ph__screen">
+                  <div class="ph__status"><span>9:41</span><span class="ph__sys"><svg viewBox="0 0 18 12"><path d="M1 11h2V8H1zM5 11h2V6H5zM9 11h2V3.5H9zM13 11h2V1h-2z"/></svg><i class="ph__bat"></i></span></div>
+                  <div class="ph__top"><span class="brand brand--sm"><b><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></b>Boletim</span><img src="/assets/img/ava/avatar-ana.webp" alt=""></div>
+                  <div class="pa">
+                    <div class="pa__kid"><img src="/assets/img/ava/avatar-julia.webp" alt=""><div><b>Júlia Lima</b><small>8º ano A · 3º bimestre</small></div></div>
+                    <div class="pa__grade">
+                      <span>Matemática</span><b>8,5</b>
+                      <span>Língua Portuguesa</span><b>8,9</b>
+                      <span>Ciências</span><b>7,8</b>
+                      <span>História</span><b>9,2</b>
+                      <span>Geografia</span><b>8,0</b>
+                      <span>Inglês</span><b>9,5</b>
+                    </div>
+                    <div class="pa__row">
+                      <div class="pa__stat"><small>Média</small><b>8,4</b><em>▲ 0,6</em></div>
+                      <div class="pa__stat"><small>Faltas</small><b>3</b><em>96% presença</em></div>
+                    </div>
+                  </div>
+                  <div class="ph__nav"><span><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</span><span class="is-on"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Notas</span><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M3 9h18"/></svg>Agenda</span><span><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Avisos</span></div>
+                </div>
+              </div>
+              <div class="ph">
+                <div class="ph__screen">
+                  <div class="ph__status"><span>9:41</span><span class="ph__sys"><svg viewBox="0 0 18 12"><path d="M1 11h2V8H1zM5 11h2V6H5zM9 11h2V3.5H9zM13 11h2V1h-2z"/></svg><i class="ph__bat"></i></span></div>
+                  <div class="ph__top"><span class="brand brand--sm"><b><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></b>Avisos</span><img src="/assets/img/ava/avatar-ana.webp" alt=""></div>
+                  <div class="pa">
+                    <div class="pa__item"><span class="r"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Falta registrada</b><small>Hoje · 1ª aula · Matemática</small></div></div>
+                    <div class="pa__item"><span class="a"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/></svg></span><div><b>Reunião de pais</b><small>Sexta, 19h · toque para confirmar</small></div></div>
+                    <div class="pa__item"><span><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></span><div><b>Nota lançada</b><small>Matemática · Prova 2 · 8,5</small></div></div>
+                    <div class="pa__item"><span><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/></svg></span><div><b>Tarefa de Ciências</b><small>Entrega na quinta</small></div></div>
+                    <div class="pa__item"><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M3 9h18"/></svg></span><div><b>Passeio ao museu</b><small>Autorização · assinada ✓</small></div></div>
+                    <div class="pa__item"><span><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b>Recado da coordenação</b><small>Semana de provas: 02 a 06/12</small></div></div>
+                  </div>
+                  <div class="ph__nav"><span><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</span><span><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>Notas</span><span><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2.5"/><path d="M3 9h18"/></svg>Agenda</span><span class="is-on"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Avisos</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aluno -->
+          <div class="roles__panel" role="tabpanel" id="ge-aluno" aria-labelledby="geb-aluno" hidden>
+            <div class="roles__text">
+              <h3>Aluno</h3>
+              <p>Vê as próprias notas, a agenda de provas e as tarefas. Com o AVA contratado, entra nas aulas on-line com o mesmo login.</p>
+              <ul class="tags"><li>Notas e faltas</li><li>Agenda de provas</li><li>Login único com o AVA</li></ul>
+            </div>
+            <div class="win" aria-hidden="true">
+              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">escola.suaescola.com.br/aluno</span></div>
+              <div class="ui ui--full">
+                <div class="ui__main">
+                  <div class="ui__head"><div><small>Área do aluno</small><b>Olá, Júlia!</b></div><span class="ui__chip">8º ano A · Manhã</span><img class="ui__me" src="/assets/img/ava/avatar-julia.webp" alt=""></div>
+                  <div class="ui__grid ui__grid--aluno">
+                    <div class="card">
+                      <div class="card__h"><b>Minhas notas · 3º bimestre</b><span class="ui__link">Boletim completo</span></div>
+                      <div class="gt gt--4 gt--h"><span>Disciplina</span><span>P1</span><span>P2</span><span>Média</span></div>
+                      <div class="gt gt--4"><span>Matemática</span><b>8,0</b><b>8,5</b><b>8,5</b></div>
+                      <div class="gt gt--4"><span>Língua Portuguesa</span><b>9,0</b><b>8,5</b><b>8,9</b></div>
+                      <div class="gt gt--4"><span>Ciências</span><b>7,5</b><b>8,0</b><b>7,8</b></div>
+                      <div class="gt gt--4"><span>História</span><b>9,5</b><b>9,0</b><b>9,2</b></div>
+                    </div>
+                    <div class="card">
+                      <div class="card__h"><b>Esta semana</b></div>
+                      <div class="todo is-done"><i></i><span>Lista de exercícios</span><small>Seg</small></div>
+                      <div class="todo"><i></i><span>Prova de Ciências</span><small class="late">Qui</small></div>
+                      <div class="todo"><i></i><span>Trabalho de História</span><small>Sex</small></div>
+                      <div class="todo"><i></i><span>Aula on-line no AVA</span><small>Sex</small></div>
+                    </div>
+                  </div>
+                  <div class="cont">
+                    <img src="/assets/img/ava/foto-marina.webp" alt="">
+                    <div class="cont__info"><small>No AVA da escola</small><b>Revisão para a prova de Ciências</b><span class="bar"><i style="--p:45%"></i></span><span class="solid-btn solid-btn--sm">▶ Continuar</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== RECURSOS COMPLETOS ========== -->
+    <section class="section av-all" id="recursos">
+      <div class="container">
+        <div class="section__head section__head--split section__head--light reveal">
+          <div>
+            <span class="eyebrow eyebrow--dark">Recursos</span>
+            <h2 class="section__title">Tudo o que vem <span class="hl-light">no sistema da sua escola</span></h2>
+          </div>
+          <p class="section__sub">Para uma escola ou para uma rede inteira, com as regras de avaliação da sua instituição.</p>
+        </div>
+        <div class="feat">
+          <div class="feat__col reveal">
+            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
+            <h3>Secretaria</h3>
+            <ul><li>Cadastro de alunos e responsáveis</li><li>Matrícula e rematrícula on-line</li><li>Turmas, séries e turnos</li><li>Declarações, histórico e transferência</li><li>Importação de dados de outro sistema</li></ul>
+          </div>
+          <div class="feat__col reveal">
+            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+            <h3>Pedagógico</h3>
+            <ul><li>Diário de classe on-line</li><li>Chamada pelo celular</li><li>Notas, médias e recuperação configuráveis</li><li>Boletim automático</li><li>Conteúdo das aulas e ocorrências</li></ul>
+          </div>
+          <div class="feat__col reveal">
+            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>Famílias e comunicação</h3>
+            <ul><li>Acesso para pais e alunos no celular</li><li>Notas e faltas assim que são lançadas</li><li>Comunicados com confirmação de leitura</li><li>Avisos por WhatsApp e e-mail</li><li>Agenda e autorizações</li></ul>
+          </div>
+          <div class="feat__col reveal">
+            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>
+            <h3>Gestão e indicadores</h3>
+            <ul><li>Painel da direção</li><li>Desempenho por turma e disciplina</li><li>Alertas de frequência e de risco</li><li>Uma escola ou rede com várias unidades</li><li>Relatórios exportáveis</li><li>Perfis, permissões e LGPD</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== INTEGRAÇÃO COM AVA E CRM ========== -->
+    <section class="section av-custom" id="integracao">
+      <div class="container">
+        <div class="custom reveal">
+          <div class="custom__text">
+            <span class="eyebrow eyebrow--dark">Funciona junto</span>
+            <h2>Gestão Escolar, AVA e CRM: <span class="hl-light">uma escola, um só cadastro.</span></h2>
+            <p>Contrate só a Gestão Escolar ou combine com as outras soluções da NEX. Os dados passam de um sistema para o outro, sem digitar duas vezes.</p>
+            <a href="/solucoes/ava" class="btn btn--light">Conhecer o AVA Institucional <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <ul class="custom__ideas">
+            <li><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><div><b>Do CRM para a matrícula</b><small>Interessado aprovado vira aluno matriculado</small></div></li>
+            <li><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><div><b>Login único</b><small>Aluno e professor entram no AVA com o mesmo acesso</small></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg><div><b>Turmas sincronizadas</b><small>Quem é matriculado já aparece no AVA</small></div></li>
+            <li><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg><div><b>Atividades on-line no boletim</b><small>Notas do AVA voltam para o diário</small></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== IMPLANTAÇÃO ========== -->
+    <section class="section process" id="implantacao">
+      <div class="container">
+        <div class="section__head section__head--split reveal">
+          <div>
+            <span class="eyebrow">Implantação</span>
+            <h2 class="section__title">Do papel ao sistema <span class="text-blue">sem parar a escola</span></h2>
+          </div>
+          <p class="section__sub">Planejamos a virada junto com a secretaria e a coordenação, de preferência entre um período letivo e outro.</p>
+        </div>
+        <ol class="steps reveal">
+          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.6-4.6M7.5 13l2-2 1.8 1.4L14.5 9"/></svg></span><span class="step__n">01</span><h3>Diagnóstico</h3><p>Rotina da escola, regras de avaliação e documentos.</p></li>
+          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 12h3M18 12h3M12 3v3M12 18v3"/></svg></span><span class="step__n">02</span><h3>Configuração</h3><p>Séries, turmas, disciplinas, médias e calendário.</p></li>
+          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg></span><span class="step__n">03</span><h3>Carga de dados</h3><p>Alunos, responsáveis e histórico importados.</p></li>
+          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M2 3h20M4 3v11a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V3M12 15v4M8 21l4-2 4 2M8 11l3-3 2 2 3-3"/></svg></span><span class="step__n">04</span><h3>Capacitação</h3><p>Secretaria, professores e coordenação.</p></li>
+          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span class="step__n">05</span><h3>Suporte</h3><p>Acompanhamento durante todo o ano letivo.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section av-faq" id="faq">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Perguntas frequentes</span>
+          <h2 class="section__title">Tire as suas <span class="text-blue">dúvidas</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>Serve para escola particular e para rede pública?</summary><p>Sim. Atende uma escola só ou uma rede com várias unidades. Na rede, cada escola tem o seu painel e a secretaria de educação vê os números de todas.</p></details>
+          <details><summary>Os pais precisam instalar algum aplicativo?</summary><p>Não. Pais e alunos acessam pelo navegador do celular, com login próprio, e recebem avisos por WhatsApp e e-mail quando sai nota, falta ou comunicado.</p></details>
+          <details><summary>As regras de média e recuperação são as da minha escola?</summary><p>Sim. Períodos (bimestre, trimestre ou semestre), pesos, fórmula de média, recuperação e conceitos são configurados de acordo com o regimento da sua instituição.</p></details>
+          <details><summary>Dá para trazer os dados do sistema que usamos hoje?</summary><p>Sim. Na implantação importamos alunos, responsáveis, turmas e histórico a partir de planilhas ou do sistema atual. O formato e o volume são avaliados no diagnóstico.</p></details>
+          <details><summary>Funciona junto com o AVA?</summary><p>Sim. Com o AVA Institucional, alunos e professores usam o mesmo login, as turmas são sincronizadas e as notas das atividades on-line podem ir para o diário.</p></details>
+          <details><summary>E o financeiro e as mensalidades?</summary><p>O foco do sistema é a vida acadêmica. Controle de mensalidades e integração com o financeiro da escola podem ser incluídos sob medida.</p></details>
+          <details><summary>Os dados dos alunos ficam seguros?</summary><p>Os dados ficam isolados por instituição, com backups automáticos, acesso controlado por perfil, conexão criptografada e tratamento conforme a LGPD, com cuidado redobrado por envolver dados de menores.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="contact" id="contato">
+      <div class="container contact__inner">
+        <div class="contact__text reveal">
+          <h2>Quer ver o sistema com a realidade da sua escola?</h2>
+          <p>Agende uma demonstração gratuita: mostramos o diário, o boletim e o acesso das famílias, e montamos a proposta para o seu cenário.</p>
+          <ul class="contact__list">
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:contato@nextecnologias.com.br">contato@nextecnologias.com.br</a></li>
+            <li><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a></li>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Segunda a sexta, das 8h às 18h</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contact-form" method="post" action="/" novalidate>
+          <label class="field"><span>Nome completo *</span><input type="text" name="nome" required placeholder="Digite seu nome"></label>
+          <div class="form__row">
+            <label class="field"><span>E-mail *</span><input type="email" name="email" required placeholder="voce@escola.com.br"></label>
+            <label class="field"><span>Telefone / WhatsApp *</span><input type="tel" name="telefone" required placeholder="(00) 00000-0000"></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span>Escola / Rede *</span><input type="text" name="instituicao" required placeholder="Nome da escola ou secretaria"></label>
+            <label class="field"><span>Cidade / UF</span><input type="text" name="cidade" placeholder="Sua cidade"></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span>Segmento</span>
+              <select name="tipo">
+                <option value="">Selecione</option>
+                <option value="escolas">Escola particular</option>
+                <option value="municipios">Rede pública / Secretaria de Educação</option>
+                <option value="superior">Instituição de Ensino Superior</option>
+                <option value="cursos">Curso técnico / livre</option>
+                <option value="outro">Outro</option>
+              </select>
+            </label>
+            <label class="field"><span>Quantidade de alunos</span>
+              <select name="interesse">
+                <option value="Gestão Escolar">Ainda não sei</option>
+                <option value="Gestão Escolar · até 300 alunos">Até 300 alunos</option>
+                <option value="Gestão Escolar · 300 a 1.500 alunos">De 300 a 1.500 alunos</option>
+                <option value="Gestão Escolar · mais de 1.500 alunos">Mais de 1.500 alunos</option>
+                <option value="Gestão Escolar · rede com várias unidades">Rede com várias unidades</option>
+              </select>
+            </label>
+          </div>
+          <label class="field"><span>Mensagem</span><textarea name="mensagem" rows="3" placeholder="Como a escola controla notas e frequência hoje?"></textarea></label>
+          <input type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+
+          <label class="check"><input type="checkbox" name="lgpd" required> <span>Concordo com o tratamento dos meus dados conforme a Política de Privacidade.</span></label>
+          <button type="submit" class="btn btn--primary btn--block">Solicitar demonstração <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="form__msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <!-- TODO: dados da empresa (CNPJ, WhatsApp, telefone e cidade) — os mesmos valores aparecem no contato e no botão do WhatsApp -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid footer__grid--5">
+        <div>
+          <a href="/" class="logo logo--light">
+            <img class="logo__mark" src="/assets/img/nex-simbolo.png" alt="" width="38" height="38">
+            <span class="logo__text">NEX<small>Tecnologias</small></span>
+          </a>
+          <p class="footer__about">AVA, CRM, gestão escolar e sistemas sob medida para instituições e empresas.</p>
+        </div>
+        <div><h4>Soluções</h4><a href="/solucoes/ava">AVA Institucional</a><a href="/solucoes/crm">CRM</a><a href="/solucoes/gestao-escolar">Gestão Escolar</a><a href="/#sob-medida">Sistemas sob medida</a></div>
+        <div><h4>Empresa</h4><a href="/#diferenciais">Diferenciais</a><a href="/#como-trabalhamos">Como trabalhamos</a><a href="/entrar">Área do cliente</a></div>
+        <div><h4>Legal</h4><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
+        <div class="footer__contact"><h4>Contato</h4><a href="mailto:contato@nextecnologias.com.br">contato@nextecnologias.com.br</a><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a><span>Cidade – UF</span><span>Seg. a sex., 8h às 18h</span></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> NEX Tecnologias · CNPJ 00.000.000/0001-00. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Gest%C3%A3o%20Escolar%20da%20NEX." class="fab" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>
+  </a>
+
+  <script src="/assets/js/main.js?v=16"></script>
+  <script src="/assets/js/solucoes.js?v=1"></script>
+</body>
+</html>

@@ -136,6 +136,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  /* ---------- Botões que já escolhem o interesse no formulário ---------- */
+  const campoInteresse = $("#form-interesse");
+  if (campoInteresse) {
+    $$("[data-interesse]").forEach((b) => {
+      b.addEventListener("click", () => { campoInteresse.value = b.dataset.interesse; });
+    });
+  }
+
   /* ---------- Formulário de contato ---------- */
   const form = $("#contact-form");
   const msg = $("#form-msg");

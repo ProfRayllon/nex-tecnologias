@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NEX Tecnologias | Desenvolvimento de sistemas, SaaS e soluções educacionais</title>
-  <meta name="description" content="A NEX Tecnologias desenvolve sistemas educacionais, plataformas corporativas SaaS e software sob medida para instituições de ensino, órgãos públicos e empresas.">
+  <title>NEX Tecnologias | AVA, CRM, Gestão Escolar e sistemas sob medida</title>
+  <meta name="description" content="A NEX Tecnologias oferece AVA Institucional, CRM e sistema de Gestão Escolar prontos para implantar, e desenvolve sistemas sob medida para instituições de ensino, órgãos públicos e empresas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -12,6 +12,7 @@
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/style.css?v=16">
   <link rel="stylesheet" href="assets/css/ava-tela.css?v=1">
+  <link rel="stylesheet" href="assets/css/solucoes.css?v=1">
 </head>
 <body>
 
@@ -25,16 +26,16 @@
 
       <nav class="nav" id="nav" aria-label="Navegação principal">
         <a href="#inicio" class="nav__link is-active">Início</a>
-        <a href="#diferenciais" class="nav__link">Diferenciais</a>
-        <a href="#atuacao" class="nav__link">Atuação</a>
         <div class="nav__drop">
           <a href="#solucoes" class="nav__link">Soluções <svg class="nav__chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
           <div class="nav__menu">
-            <a href="/solucoes/ava" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span><span><b>AVA Institucional</b><small>Ensino, acompanhamento e certificação com a sua marca</small></span></a>
-            <a href="#solucoes" class="nav__sub" data-goto-tab="t-crm"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><span><b>CRM Educacional</b><small>Captação, editais e relacionamento</small></span></a>
-            <a href="#solucoes" class="nav__sub" data-goto-tab="t-cons"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span><span><b>Consultoria</b><small>Processos, sistemas e integrações</small></span></a>
+            <a href="/solucoes/ava" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span><span><b>AVA Institucional</b><small>Cursos, acompanhamento e certificados com a sua marca</small></span></a>
+            <a href="/solucoes/crm" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><span><b>CRM</b><small>Funil de vendas, atendimento e relacionamento</small></span></a>
+            <a href="/solucoes/gestao-escolar" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span><span><b>Gestão Escolar</b><small>Matrícula, diário, notas e app para as famílias</small></span></a>
+            <a href="#sob-medida" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17"/></svg></span><span><b>Sistemas sob medida</b><small>Software, integrações e APIs para o seu processo</small></span></a>
           </div>
         </div>
+        <a href="#diferenciais" class="nav__link">Diferenciais</a>
         <a href="#como-trabalhamos" class="nav__link">Como trabalhamos</a>
         <a href="/entrar" class="nav__link nav__cliente"><svg viewBox="0 0 24 24" class="ico"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Área do cliente</a>
         <a href="#contato" class="btn btn--primary btn--sm nav__cta">Fale conosco
@@ -55,11 +56,11 @@
       <div class="container hero__inner">
         <div class="hero__content">
           <h1 class="hero__title reveal">
-            Sistemas inteligentes para um futuro <span class="text-grad">mais conectado.</span>
+            Sistemas para ensinar, vender e gerir <span class="text-grad">com tudo conectado.</span>
           </h1>
           <p class="hero__text reveal">
-            A NEX Tecnologias desenvolve sistemas sob medida. Analisamos processos engessados ou difíceis e, com consultoria,
-            transformamos cada desafio em uma solução: um sistema, uma integração ou uma API que resolve o problema de verdade.
+            A NEX Tecnologias oferece <b>AVA Institucional</b>, <b>CRM</b> e <b>Gestão Escolar</b> prontos para implantar com a sua marca,
+            e desenvolve sistemas sob medida quando o seu processo pede algo único. Do diagnóstico ao suporte, com o mesmo time.
           </p>
 
           <div class="hero__actions reveal">
@@ -90,72 +91,41 @@
       </div>
     </section>
 
-    <!-- ========== DIFERENCIAIS (BANNER AZUL) ========== -->
-    <section class="section diff" id="diferenciais">
-      <div class="container">
-        <div class="diff__card reveal">
-          <div class="diff__photo">
-            <img src="assets/img/consultor-busto.png" alt="Consultor da NEX Tecnologias" width="640" height="747" loading="lazy">
-          </div>
-          <div class="diff__content">
-            <h2>Tecnologia completa, segura e <span class="hl-light">pronta para escalar</span></h2>
-            <div class="diff__grid">
-              <div class="diff__item">
-                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>
-                <div><b>Plataformas 100% em nuvem</b><p>Acesso seguro de qualquer lugar, sem instalar nada.</p></div>
-              </div>
-              <div class="diff__item">
-                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span>
-                <div><b>Time de especialistas</b><p>Desenvolvedores, analistas e consultores ao seu lado.</p></div>
-              </div>
-              <div class="diff__item">
-                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
-                <div><b>Implantação ágil</b><p>Configuração, migração de dados e treinamento assistidos.</p></div>
-              </div>
-              <div class="diff__item">
-                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-                <div><b>Atendimento humanizado</b><p>Time dedicado da implantação ao suporte contínuo.</p></div>
-              </div>
-              <div class="diff__item">
-                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>
-                <div><b>Decisões com dados</b><p>Painéis e indicadores em tempo real para gestores.</p></div>
-              </div>
-              <div class="diff__item">
-                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
-                <div><b>Segurança e LGPD</b><p>Dados protegidos, backups e controle de acesso por perfil.</p></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== FRENTES DE ATUAÇÃO ========== -->
-    <section class="section areas" id="atuacao">
+    <!-- ========== O QUE OFERECEMOS ========== -->
+    <section class="section areas" id="oferta">
       <div class="container">
         <div class="section__head section__head--split reveal">
           <div>
-            <span class="eyebrow">Frentes de atuação</span>
-            <h2 class="section__title">Sistemas para ensinar, gerir e <span class="text-blue">resolver de verdade</span></h2>
+            <span class="eyebrow">O que oferecemos</span>
+            <h2 class="section__title">Três sistemas prontos e <span class="text-blue">o que mais o seu processo pedir</span></h2>
           </div>
-          <p class="section__sub">Do produto pronto ao software feito sob medida, com o mesmo time do início ao fim.</p>
+          <p class="section__sub">Cada solução tem página própria com as telas, os recursos e como funciona a implantação.</p>
         </div>
-        <div class="areas__grid">
-          <article class="area reveal">
-            <span class="area__ico"><svg viewBox="0 0 24 24"><path d="M21.4 10.9a1 1 0 0 0 0-1.8l-8.6-3.9a2 2 0 0 0-1.6 0L2.6 9.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0z"/><path d="M22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>
-            <h3>Sistemas educacionais</h3>
-            <p>AVA, CRM e gestão do ensino para escolas, faculdades e redes públicas.</p>
-          </article>
-          <article class="area reveal">
-            <span class="area__ico"><svg viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M10 6h4M10 10h4M10 14h4M10 18h4"/></svg></span>
-            <h3>Sistemas corporativos</h3>
-            <p>Plataformas SaaS para gestão, atendimento e operação de empresas.</p>
-          </article>
-          <article class="area reveal">
-            <span class="area__ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M5.5 5.5h.01M8.5 5.5h.01M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17"/></svg></span>
-            <h3>Desenvolvimento sob medida</h3>
-            <p>Software construído em torno do seu processo e integrado ao que você já usa.</p>
-          </article>
+        <div class="prods">
+          <a href="/solucoes/ava" class="prod reveal">
+            <span class="prod__ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span>
+            <h3>AVA Institucional</h3>
+            <p>Ambiente virtual de aprendizagem com a sua marca: cursos, trilhas, avaliações, certificados e acompanhamento de cada aluno.</p>
+            <span class="prod__go">Conhecer o AVA <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="/solucoes/crm" class="prod reveal">
+            <span class="prod__ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>CRM</h3>
+            <p>Contatos, funil de vendas, WhatsApp e e-mail, tarefas e metas da equipe em um só lugar. Para qualquer empresa que vende ou capta.</p>
+            <span class="prod__go">Conhecer o CRM <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="/solucoes/gestao-escolar" class="prod reveal">
+            <span class="prod__ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span>
+            <h3>Gestão Escolar</h3>
+            <p>Matrícula, turmas, diário de classe, notas e frequência, com indicadores para a direção e acesso para pais e alunos.</p>
+            <span class="prod__go">Conhecer a Gestão Escolar <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a href="#sob-medida" class="prod prod--alt reveal">
+            <span class="prod__ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17"/></svg></span>
+            <h3>Sistemas sob medida</h3>
+            <p>Analisamos o seu processo e desenvolvemos o sistema, a integração ou a API que resolve o problema de verdade.</p>
+            <span class="prod__go">Como funciona <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
         </div>
       </div>
     </section>
@@ -166,9 +136,9 @@
         <div class="section__head section__head--split reveal">
           <div>
             <span class="eyebrow">Nossas soluções</span>
-            <h2 class="section__title">Plataformas prontas e sistemas <span class="text-blue">feitos para o seu processo</span></h2>
+            <h2 class="section__title">Veja cada sistema <span class="text-blue">por dentro</span></h2>
           </div>
-          <p class="section__sub">Produtos para a educação e consultoria para criar a solução certa para o seu desafio, do diagnóstico ao sistema funcionando.</p>
+          <p class="section__sub">Todos funcionam no computador e no celular, com a identidade da sua instituição, e podem ser contratados juntos ou separados.</p>
         </div>
 
         <div class="tabs reveal">
@@ -179,11 +149,11 @@
             </button>
             <button class="tab" role="tab" aria-selected="false" aria-controls="tab-crm" id="t-crm">
               <span class="tab__ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
-              <span><strong>CRM Educacional</strong><small>Captação, editais e relacionamento</small></span>
+              <span><strong>CRM</strong><small>Vendas, atendimento e relacionamento</small></span>
             </button>
-            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-cons" id="t-cons">
-              <span class="tab__ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span>
-              <span><strong>Consultoria</strong><small>Processos, sistemas e integrações</small></span>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-esc" id="t-esc">
+              <span class="tab__ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span>
+              <span><strong>Gestão Escolar</strong><small>Secretaria, diário e famílias</small></span>
             </button>
           </div>
 
@@ -258,52 +228,94 @@
           <div class="tabs__panel" role="tabpanel" id="tab-crm" aria-labelledby="t-crm" hidden>
             <div class="panel__text">
               <span class="badge">Produto</span>
-              <h3>CRM Educacional</h3>
-              <p>Organiza a jornada do candidato, do primeiro interesse à matrícula. Editais, inscrições, documentos e comunicação ficam em um só lugar, e a equipe sabe exatamente quem precisa de atenção em cada etapa.</p>
-              <p class="panel__publico"><b>Para quem:</b> instituições com processos seletivos, vestibulares e campanhas de captação.</p>
+              <h3>CRM</h3>
+              <p>Organiza a jornada do cliente, do primeiro contato ao fechamento e ao pós-venda. Contatos, conversas e negócios ficam em um só lugar, e a equipe sabe exatamente quem precisa de atenção em cada etapa.</p>
+              <p class="panel__publico"><b>Para quem:</b> empresas de serviços, comércio, saúde e instituições de ensino que captam alunos.</p>
               <ul class="checklist">
-                <li>Editais e processos seletivos com inscrição on-line</li>
-                <li>Recebimento e conferência de documentos</li>
-                <li>Funil de captação com as etapas do seu jeito</li>
-                <li>Mensagens automáticas por e-mail e WhatsApp</li>
-                <li>Indicadores de conversão por curso, campanha e canal</li>
+                <li>Funil visual com as etapas do seu processo</li>
+                <li>WhatsApp, e-mail e formulários do site no mesmo lugar</li>
+                <li>Tarefas, lembretes e distribuição automática de leads</li>
+                <li>Propostas, metas e previsão de receita</li>
+                <li>Conversão por vendedor, campanha e canal</li>
               </ul>
-              <a href="#contato" class="btn btn--primary">Quero conhecer o CRM <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a href="/solucoes/crm" class="btn btn--primary">Conhecer o CRM por dentro <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
             <div class="panel__visual">
               <div class="kanban">
-                <div class="kanban__head"><b>Processo Seletivo 2027.1</b><span class="pill">Edital nº 012</span></div>
+                <div class="kanban__head"><b>Funil de vendas · Dezembro</b><span class="pill">R$ 284 mil em aberto</span></div>
                 <div class="kanban__cols">
-                  <div class="kcol"><small>Inscritos <em>482</em></small><div class="kcard"></div><div class="kcard"></div><div class="kcard"></div></div>
-                  <div class="kcol"><small>Documentação <em>215</em></small><div class="kcard"></div><div class="kcard kcard--hl"></div></div>
-                  <div class="kcol"><small>Aprovados <em>140</em></small><div class="kcard"></div><div class="kcard"></div></div>
-                  <div class="kcol"><small>Matriculados <em>118</em></small><div class="kcard kcard--ok"></div></div>
+                  <div class="kcol"><small>Novo lead <em>18</em></small><div class="kcard"></div><div class="kcard"></div><div class="kcard"></div></div>
+                  <div class="kcol"><small>Qualificação <em>9</em></small><div class="kcard"></div><div class="kcard kcard--hl"></div></div>
+                  <div class="kcol"><small>Proposta <em>6</em></small><div class="kcard"></div><div class="kcard"></div></div>
+                  <div class="kcol"><small>Fechado <em>4</em></small><div class="kcard kcard--ok"></div></div>
                 </div>
                 <div class="funnel">
-                  <div style="--w:100%"><span>Interessados</span></div>
-                  <div style="--w:72%"><span>Inscrições</span></div>
-                  <div style="--w:46%"><span>Aprovados</span></div>
-                  <div style="--w:34%"><span>Matrículas</span></div>
+                  <div style="--w:100%"><span>Leads</span></div>
+                  <div style="--w:72%"><span>Qualificados</span></div>
+                  <div style="--w:46%"><span>Propostas</span></div>
+                  <div style="--w:34%"><span>Vendas</span></div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- CONSULTORIA -->
-          <div class="tabs__panel" role="tabpanel" id="tab-cons" aria-labelledby="t-cons" hidden>
+          <!-- GESTÃO ESCOLAR -->
+          <div class="tabs__panel" role="tabpanel" id="tab-esc" aria-labelledby="t-esc" hidden>
+            <div class="panel__text">
+              <span class="badge">Produto</span>
+              <h3>Gestão Escolar</h3>
+              <p>O sistema da escola inteira: a secretaria matricula, o professor faz a chamada e lança notas, a direção acompanha os indicadores e as famílias veem tudo pelo celular.</p>
+              <p class="panel__publico"><b>Para quem:</b> escolas particulares, redes públicas de ensino e cursos técnicos.</p>
+              <ul class="checklist">
+                <li>Cadastro de alunos, matrícula e rematrícula on-line</li>
+                <li>Diário de classe com chamada e notas pelo celular</li>
+                <li>Boletim automático com as regras da sua escola</li>
+                <li>Acesso para pais e alunos, com avisos de nota e falta</li>
+                <li>Indicadores de desempenho, frequência e risco</li>
+              </ul>
+              <a href="/solucoes/gestao-escolar" class="btn btn--primary">Conhecer a Gestão Escolar <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <div class="panel__visual">
+              <div class="kanban esc">
+                <div class="kanban__head"><b>Diário · 8º ano A · Matemática</b><span class="pill">3º bimestre</span></div>
+                <div class="esc__row esc__row--h"><span>Aluno</span><span>Freq.</span><span>Média</span><span>Situação</span></div>
+                <div class="esc__row"><span><img src="/assets/img/ava/avatar-julia.webp" alt="">Júlia Lima</span><span>96%</span><b>8,5</b><em class="ok">Em dia</em></div>
+                <div class="esc__row"><span><img src="/assets/img/ava/avatar-carlos.webp" alt="">Carlos Mendes</span><span>78%</span><b class="low">6,2</b><em class="risk">Atenção</em></div>
+                <div class="esc__row"><span><img src="/assets/img/ava/avatar-livia.webp" alt="">Lívia Martins</span><span>100%</span><b>9,5</b><em class="ok">Em dia</em></div>
+                <div class="esc__row"><span><img src="/assets/img/ava/avatar-marina.webp" alt="">Marina Souza</span><span>92%</span><b>7,5</b><em class="ok">Em dia</em></div>
+                <div class="esc__push"><span><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><b>Responsável de Júlia</b><small>Nota lançada: Matemática · 8,5</small></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOB MEDIDA ========== -->
+    <section class="section" id="sob-medida">
+      <div class="container">
+        <div class="section__head section__head--split reveal">
+          <div>
+            <span class="eyebrow">Sistemas sob medida</span>
+            <h2 class="section__title">Processo engessado? <span class="text-blue">A gente transforma em sistema.</span></h2>
+          </div>
+          <p class="section__sub">Quando nenhum produto pronto resolve, começamos pelo diagnóstico do processo e construímos a solução certa.</p>
+        </div>
+        <div class="tabs reveal">
+          <div class="tabs__panel">
             <div class="panel__text">
               <span class="badge">Serviço</span>
-              <h3>Consultoria em processos e sistemas</h3>
-              <p>Quando um processo está engessado, lento ou cheio de planilhas, entramos para entender a fundo como ele funciona hoje e desenhar a solução computacional que resolve: um sistema sob medida, uma integração entre ferramentas ou uma API.</p>
+              <h3>Do diagnóstico ao sistema funcionando</h3>
+              <p>Entramos para entender como o processo funciona hoje, onde estão os gargalos e o que a sua equipe precisa. Depois desenhamos e desenvolvemos a solução: um sistema web, uma integração entre ferramentas ou uma API.</p>
               <p class="panel__publico"><b>Para quem:</b> empresas, órgãos públicos e instituições de ensino com processos que precisam evoluir.</p>
               <ul class="checklist">
-                <li>Mapeamento do processo atual e dos gargalos</li>
-                <li>Proposta de solução com escopo, prazo e investimento claros</li>
-                <li>Desenvolvimento de sistemas sob medida</li>
+                <li>Mapeamento do processo e dos gargalos</li>
+                <li>Proposta com escopo, prazo e investimento claros</li>
+                <li>Sistemas web e aplicativos sob medida</li>
                 <li>Integrações e APIs entre os sistemas que você já usa</li>
-                <li>Acompanhamento e evolução depois da entrega</li>
+                <li>Suporte e evolução depois da entrega</li>
               </ul>
-              <a href="#contato" class="btn btn--primary">Falar com um consultor <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a href="#contato" class="btn btn--primary" data-interesse="Sistema sob medida">Contar o meu desafio <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
             <div class="panel__visual">
               <div class="roadmap">
@@ -311,121 +323,49 @@
                 <div class="rm__item is-done"><i>2</i><div><b>Diagnóstico dos gargalos</b><small>Concluído</small></div></div>
                 <div class="rm__item is-now"><i>3</i><div><b>Desenho da solução</b><small>Em andamento · 68%</small><div class="prog"><i style="--p:68%"></i></div></div></div>
                 <div class="rm__item"><i>4</i><div><b>Sistema, integração ou API</b><small>Próxima etapa</small></div></div>
-                <div class="rm__item"><i>5</i><div><b>Acompanhamento</b><small>Evolução contínua</small></div></div>
+                <div class="rm__item"><i>5</i><div><b>Suporte e evolução</b><small>Contínuo</small></div></div>
               </div>
             </div>
           </div>
         </div>
-
-        <!-- Valores entregues -->
-        <div class="section__head section__head--split benefits__head reveal">
-          <div>
-            <span class="eyebrow">Valores</span>
-            <h2 class="section__title">O valor que entregamos na sua <span class="text-blue">operação</span></h2>
-          </div>
-          <p class="section__sub">O que muda no dia a dia quando o processo vira sistema.</p>
-        </div>
-        <div class="valores">
-          <article class="valor reveal">
-            <span class="valor__ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
-            <h3>Mais economia</h3>
-            <p>Processos digitais reduzem custos operacionais, eliminam retrabalho e liberam a equipe para o que realmente importa.</p>
-            <ul class="valor__tags"><li>Processos 100% digitais</li><li>Menos retrabalho</li><li>Infraestrutura em nuvem</li></ul>
-          </article>
-          <article class="valor reveal">
-            <span class="valor__ico"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM12 6v6l4 2"/></svg></span>
-            <h3>Agilidade no dia a dia</h3>
-            <p>Inscrições, matrículas, aprovações e certificados acontecem on-line, em minutos, sem filas e sem planilhas paralelas.</p>
-            <ul class="valor__tags"><li>Fluxos automatizados</li><li>Notificações em tempo real</li><li>Acesso de qualquer lugar</li></ul>
-          </article>
-          <article class="valor reveal">
-            <span class="valor__ico"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></span>
-            <h3>Tudo em um só lugar</h3>
-            <p>Informações centralizadas e integradas entre as plataformas: um único ponto de verdade para toda a organização.</p>
-            <ul class="valor__tags"><li>Integração entre sistemas</li><li>APIs abertas</li><li>Cadastro único</li></ul>
-          </article>
-          <article class="valor reveal">
-            <span class="valor__ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span>
-            <h3>Qualidade na entrega</h3>
-            <p>Interfaces pensadas para quem usa: trilhas, avaliações e acompanhamento individual, com experiência simples em qualquer tela.</p>
-            <ul class="valor__tags"><li>Design centrado no usuário</li><li>Responsivo</li><li>Acessibilidade</li></ul>
-          </article>
-          <article class="valor reveal">
-            <span class="valor__ico"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
-            <h3>Transparência</h3>
-            <p>Relatórios claros para gestores, órgãos de controle e comunidade, com histórico completo de cada ação.</p>
-            <ul class="valor__tags"><li>Trilha de auditoria</li><li>Controle de acesso por perfil</li><li>Adequação à LGPD</li></ul>
-          </article>
-          <article class="valor reveal">
-            <span class="valor__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>
-            <h3>Melhores decisões</h3>
-            <p>Painéis e indicadores em tempo real para planejar com base em dados, não em achismo.</p>
-            <ul class="valor__tags"><li>Dashboards gerenciais</li><li>Metas e alertas</li><li>Exportação de dados</li></ul>
-          </article>
-        </div>
       </div>
     </section>
 
-    <!-- ========== FAIXA DE TECNOLOGIAS ========== -->
-    <!-- ========== MÓDULOS ========== -->
-    <section class="section modules">
+    <!-- ========== DIFERENCIAIS (BANNER AZUL) ========== -->
+    <section class="section diff" id="diferenciais">
       <div class="container">
-        <div class="section__head section__head--split reveal">
-          <div>
-            <span class="eyebrow">Módulos</span>
-            <h2 class="section__title">Tecnologia para quem quer <span class="text-blue">estar à frente</span></h2>
+        <div class="diff__card reveal">
+          <div class="diff__photo">
+            <img src="assets/img/consultor-busto.png" alt="Consultor da NEX Tecnologias" width="640" height="747" loading="lazy">
           </div>
-          <p class="section__sub">Recursos prontos para usar, que se combinam conforme a sua necessidade.</p>
-        </div>
-
-        <div class="modules__inner">
-          <div class="modules__photo reveal">
-            <img src="assets/img/equipe.png" alt="Equipe de gestão educacional analisando dados em um tablet" width="800" height="960" loading="lazy">
-            <div class="checkcard" aria-hidden="true">
-              <b>Tarefas de hoje</b>
-              <label><input type="checkbox" checked tabindex="-1"><span>Publicar edital</span></label>
-              <label><input type="checkbox" checked tabindex="-1"><span>Liberar trilha de formação</span></label>
-              <label><input type="checkbox" tabindex="-1"><span>Emitir certificados</span></label>
+          <div class="diff__content">
+            <h2>Tecnologia completa, segura e <span class="hl-light">pronta para escalar</span></h2>
+            <div class="diff__grid">
+              <div class="diff__item">
+                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>
+                <div><b>Plataformas 100% em nuvem</b><p>Acesso seguro de qualquer lugar, sem instalar nada.</p></div>
+              </div>
+              <div class="diff__item">
+                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span>
+                <div><b>Time de especialistas</b><p>Desenvolvedores, analistas e consultores ao seu lado.</p></div>
+              </div>
+              <div class="diff__item">
+                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+                <div><b>Implantação ágil</b><p>Configuração, migração de dados e treinamento assistidos.</p></div>
+              </div>
+              <div class="diff__item">
+                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+                <div><b>Atendimento humanizado</b><p>Time dedicado da implantação ao suporte contínuo.</p></div>
+              </div>
+              <div class="diff__item">
+                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>
+                <div><b>Decisões com dados</b><p>Painéis e indicadores em tempo real para gestores.</p></div>
+              </div>
+              <div class="diff__item">
+                <span class="diff__ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+                <div><b>Segurança e LGPD</b><p>Dados protegidos, backups e controle de acesso por perfil.</p></div>
+              </div>
             </div>
-          </div>
-
-          <div class="modules__grid">
-            <button class="mod reveal" data-goto-tab="t-ava">
-              <span class="mod__ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span>
-              <b>Sala de aula virtual</b>
-              <p>Cursos, videoaulas, fóruns e avaliações em um ambiente com a sua marca.</p>
-              <span class="mod__more">Ver no AVA →</span>
-            </button>
-            <button class="mod reveal" data-goto-tab="t-crm">
-              <span class="mod__ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
-              <b>Editais e seleções</b>
-              <p>Publique editais, receba inscrições e documentos e divulgue resultados.</p>
-              <span class="mod__more">Ver no CRM →</span>
-            </button>
-            <button class="mod reveal" data-goto-tab="t-crm">
-              <span class="mod__ico"><svg viewBox="0 0 24 24"><path d="M22 3H2l8 9.5V19l4 2v-8.5z"/></svg></span>
-              <b>Funil de captação</b>
-              <p>Acompanhe cada interessado, do primeiro contato até a matrícula.</p>
-              <span class="mod__more">Ver no CRM →</span>
-            </button>
-            <button class="mod reveal" data-goto-tab="t-ava">
-              <span class="mod__ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg></span>
-              <b>Certificação digital</b>
-              <p>Certificados automáticos, com código de validação on-line.</p>
-              <span class="mod__more">Ver no AVA →</span>
-            </button>
-            <button class="mod reveal" data-goto-tab="t-crm">
-              <span class="mod__ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-              <b>Comunicação integrada</b>
-              <p>E-mail, WhatsApp e notificações automáticas para alunos e famílias.</p>
-              <span class="mod__more">Ver no CRM →</span>
-            </button>
-            <button class="mod reveal" data-goto-tab="t-cons">
-              <span class="mod__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>
-              <b>Indicadores e relatórios</b>
-              <p>Painéis de gestão com metas, evasão, desempenho e conversão.</p>
-              <span class="mod__more">Ver na Consultoria →</span>
-            </button>
           </div>
         </div>
       </div>
@@ -457,7 +397,7 @@
         <div class="support__text reveal">
           <span class="eyebrow">Atendimento humanizado</span>
           <h2 class="section__title">Gente de verdade <span class="text-blue">do outro lado</span></h2>
-          <p class="section__sub">Cada cliente conta com um time dedicado de implantação e suporte. Atendimento por chat, e-mail, telefone e WhatsApp, com quem entende de educação.</p>
+          <p class="section__sub">Cada cliente conta com um time dedicado de implantação e suporte. Atendimento por chat, e-mail, telefone e WhatsApp, com quem entende do seu negócio.</p>
           <a href="#contato" class="btn btn--primary">Converse com nosso time <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <div class="support__phone reveal" aria-hidden="true">
@@ -499,8 +439,9 @@
           <p>Descubra como a NEX pode transformar a sua instituição ou empresa com tecnologia.</p>
           <p>Fale com nosso time de especialistas e agende uma demonstração gratuita.</p>
           <ul class="contact__list">
-            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contato@nextecnologias.com.br</li>
-            <li><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(00) 0000-0000</li>
+            <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:contato@nextecnologias.com.br">contato@nextecnologias.com.br</a></li>
+            <li><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a></li>
+            <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Segunda a sexta, das 8h às 18h</li>
           </ul>
         </div>
 
@@ -522,16 +463,18 @@
                 <option value="superior">Instituição de Ensino Superior</option>
                 <option value="escolas">Escola / Curso livre</option>
                 <option value="empresas">Empresa</option>
+                <option value="publico">Órgão público</option>
                 <option value="outro">Outro</option>
               </select>
             </label>
             <label class="field"><span>Interesse</span>
-              <select name="interesse">
+              <select name="interesse" id="form-interesse">
                 <option value="">Selecione</option>
-                <option>Sistemas educacionais (AVA / CRM)</option>
-                <option>Sistemas corporativos (SaaS)</option>
-                <option>Desenvolvimento sob medida</option>
-                <option>Consultoria</option>
+                <option>AVA Institucional</option>
+                <option>CRM</option>
+                <option>Gestão Escolar</option>
+                <option>Sistema sob medida</option>
+                <option>Mais de uma solução</option>
               </select>
             </label>
           </div>
@@ -547,31 +490,32 @@
   </main>
 
   <!-- ========== FOOTER ========== -->
+  <!-- TODO: dados da empresa (CNPJ, WhatsApp, telefone e cidade) — os mesmos valores aparecem no contato e no botão do WhatsApp -->
   <footer class="footer">
     <div class="container">
-      <div class="footer__grid">
+      <div class="footer__grid footer__grid--5">
         <div>
           <a href="#inicio" class="logo logo--light">
             <img class="logo__mark" src="assets/img/nex-simbolo.png" alt="" width="38" height="38">
             <span class="logo__text">NEX<small>Tecnologias</small></span>
           </a>
-          <p class="footer__about">Conectando ideias hoje para um amanhã mais inteligente.</p>
+          <p class="footer__about">AVA, CRM, gestão escolar e sistemas sob medida para instituições e empresas.</p>
         </div>
-        <div><h4>Soluções</h4><a href="/solucoes/ava">AVA Institucional</a><a href="#solucoes">Sistemas educacionais</a><a href="#solucoes">Sistemas corporativos</a><a href="#solucoes">Desenvolvimento sob medida</a><a href="#solucoes">Consultoria</a></div>
-        <div><h4>Institucional</h4><a href="#diferenciais">Diferenciais</a><a href="#atuacao">Frentes de atuação</a><a href="#como-trabalhamos">Como trabalhamos</a><a href="#contato">Contato</a><a href="/entrar">Área do cliente</a></div>
-        <div><h4>Legal</h4><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a><a href="#">Política de Cookies</a></div>
+        <div><h4>Soluções</h4><a href="/solucoes/ava">AVA Institucional</a><a href="/solucoes/crm">CRM</a><a href="/solucoes/gestao-escolar">Gestão Escolar</a><a href="#sob-medida">Sistemas sob medida</a></div>
+        <div><h4>Empresa</h4><a href="#diferenciais">Diferenciais</a><a href="#como-trabalhamos">Como trabalhamos</a><a href="/entrar">Área do cliente</a></div>
+        <div><h4>Legal</h4><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
+        <div class="footer__contact"><h4>Contato</h4><a href="mailto:contato@nextecnologias.com.br">contato@nextecnologias.com.br</a><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a><span>Cidade – UF</span><span>Seg. a sex., 8h às 18h</span></div>
       </div>
       <div class="footer__bottom">
-        <span>© <span id="year"></span> NEX Tecnologias. Todos os direitos reservados.</span>
+        <span>© <span id="year"></span> NEX Tecnologias · CNPJ 00.000.000/0001-00. Todos os direitos reservados.</span>
       </div>
     </div>
   </footer>
 
-  <!-- TODO: trocar 5500000000000 pelo número real (55 + DDD + número) -->
   <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NEX%20Tecnologias." class="fab" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>
   </a>
 
-  <script src="assets/js/main.js?v=15"></script>
+  <script src="assets/js/main.js?v=16"></script>
 </body>
 </html>
