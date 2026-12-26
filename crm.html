@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CRM | NEX Tecnologias</title>
-  <meta name="description" content="O CRM da NEX organiza contatos, funil de vendas, atendimento por WhatsApp e e-mail, tarefas e metas em um só lugar. Para empresas de serviços, comércio, saúde e instituições de ensino.">
+  <title>CRM Institucional | NEX Tecnologias</title>
+  <meta name="description" content="CRM Institucional da NEX para a área educacional: cadastro de participantes, conferência de documentos, classificação de editais, indicadores e painéis do administrador para programas, equipes e bolsistas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -14,8 +14,9 @@
   <link rel="stylesheet" href="/assets/css/ava-tela.css?v=1">
   <link rel="stylesheet" href="/assets/css/ava.css?v=7">
   <link rel="stylesheet" href="/assets/css/solucoes.css?v=1">
+  <link rel="stylesheet" href="/assets/css/crm.css?v=1">
 </head>
-<body>
+<body class="cr-page">
 
   <!-- ========== HEADER ========== -->
   <header class="header" id="header">
@@ -31,14 +32,14 @@
           <a href="/#solucoes" class="nav__link is-current">Soluções <svg class="nav__chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
           <div class="nav__menu">
             <a href="/solucoes/ava" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span><span><b>AVA Institucional</b><small>Cursos, acompanhamento e certificados com a sua marca</small></span></a>
-            <a href="/solucoes/crm" class="nav__sub is-current" aria-current="page"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><span><b>CRM</b><small>Funil de vendas, atendimento e relacionamento</small></span></a>
+            <a href="/solucoes/crm" class="nav__sub is-current" aria-current="page"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><span><b>CRM Institucional</b><small>Editais, programas e equipes: cadastro, documentos e indicadores</small></span></a>
             <a href="/solucoes/gestao-escolar" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span><span><b>Gestão Escolar</b><small>Matrícula, diário, notas e app para as famílias</small></span></a>
             <a href="/#sob-medida" class="nav__sub"><span class="nav__sub-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17"/></svg></span><span><b>Sistemas sob medida</b><small>Software, integrações e APIs para o seu processo</small></span></a>
           </div>
         </div>
-        <a href="#perfis" class="nav__link">Na prática</a>
-        <a href="#segmentos" class="nav__link">Segmentos</a>
-        <a href="#recursos" class="nav__link">Recursos</a>
+        <a href="#funcoes" class="nav__link">Funções</a>
+        <a href="#aplicacoes" class="nav__link">Onde se aplica</a>
+        <a href="#ciclo" class="nav__link">Como funciona</a>
         <a href="#faq" class="nav__link">Dúvidas</a>
         <a href="#contato" class="btn btn--primary btn--sm nav__cta">Solicitar demonstração
           <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -55,391 +56,317 @@
 
   <main>
     <!-- ========== HERO ========== -->
-    <section class="av-hero" id="inicio">
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="container av-hero__inner">
-        <div class="av-hero__content">
-          <nav class="av-crumb reveal" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/#solucoes">Soluções</a><span>/</span><b>CRM</b></nav>
-          <span class="eyebrow reveal">CRM · Gestão de clientes</span>
-          <h1 class="av-hero__title reveal">Nenhum cliente esquecido. <span class="text-grad">Nenhuma venda perdida no caminho.</span></h1>
-          <p class="av-hero__text reveal">Contatos, funil de vendas, conversas de <b>WhatsApp e e-mail</b>, tarefas e metas em um só lugar. A equipe sabe o que fazer hoje e a gestão vê o resultado em tempo real.</p>
+    <section class="cr-hero" id="inicio">
+      <div class="container cr-hero__inner">
+        <div>
+          <nav class="cr-crumb reveal" aria-label="Você está em"><a href="/">Início</a><span>/</span><a href="/#solucoes">Soluções</a><span>/</span><b>CRM Institucional</b></nav>
+          <span class="cr-tag reveal">CRM Institucional · Educação</span>
+          <h1 class="reveal">Do edital ao relatório final, <span>o programa inteiro em um só painel.</span></h1>
+          <p class="cr-hero__text reveal">Para secretarias, instituições de ensino e programas educacionais que precisam <b>cadastrar pessoas, conferir documentos, classificar candidatos e acompanhar indicadores</b> de uma equipe ou de um edital, sem planilhas espalhadas.</p>
           <div class="hero__actions reveal">
             <a href="#contato" class="btn btn--primary">Solicitar demonstração <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a href="#perfis" class="btn btn--outline">Ver por dentro</a>
+            <a href="#funcoes" class="btn btn--outline">Ver o que ele faz</a>
           </div>
-          <ul class="av-trust reveal">
-            <li><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>WhatsApp integrado</li>
-            <li><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 12h3M18 12h3M12 3v3M12 18v3"/></svg>Etapas do seu jeito</li>
-            <li><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Dados protegidos (LGPD)</li>
-          </ul>
         </div>
 
-        <!-- Tela do funil -->
-        <div class="sx sx--solo reveal" id="sx" aria-hidden="true">
-          <div class="hx__tilt">
-            <div class="win">
-              <div class="win__bar"><i></i><i></i><i></i><span class="win__url"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>crm.suaempresa.com.br/funil</span></div>
-              <div class="ui">
-                <aside class="ui__side">
-                  <span class="brand brand--light"><b><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></b>Sua Empresa</span>
-                  <span class="ui__nav is-on"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM9 3v18M15 3v18"/></svg>Funil</span>
-                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Contatos</span>
-                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Conversas</span>
-                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Tarefas</span>
-                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg>Relatórios</span>
-                  <span class="ui__nav"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Automações</span>
-                </aside>
-                <div class="ui__main">
-                  <div class="ui__head"><div><small>Funil de vendas</small><b>Novos negócios · Dezembro</b></div><span class="ui__chip">R$ 284 mil em aberto</span><img class="ui__me" src="/assets/img/ava/avatar-ana.webp" alt=""></div>
-                  <div class="pipe">
-                    <div class="pipe__col" style="--c:#7DD3FC">
-                      <div class="pipe__h"><span>Novo lead</span><em>18</em></div>
-                      <div class="deal"><span class="ch ch--wa">WhatsApp</span><b>Clínica Vida</b><div class="deal__f"><strong>R$ 8.900</strong><img src="/assets/img/ava/avatar-rafael.webp" alt=""></div></div>
-                      <div class="deal"><span class="ch ch--site">Site</span><b>Colégio Horizonte</b><div class="deal__f"><strong>R$ 21.000</strong><img src="/assets/img/ava/avatar-marina.webp" alt=""></div></div>
-                      <div class="deal"><span class="ch ch--ind">Indicação</span><b>Auto Center Rota</b><div class="deal__f"><strong>R$ 4.300</strong><img src="/assets/img/ava/avatar-rafael.webp" alt=""></div></div>
-                    </div>
-                    <div class="pipe__col" style="--c:#3B82F6">
-                      <div class="pipe__h"><span>Qualificação</span><em>9</em></div>
-                      <div class="deal deal--move"><span class="ch">E-mail</span><b>Construtora Alfa</b><div class="deal__f"><strong>R$ 36.500</strong><img src="/assets/img/ava/avatar-carlos.webp" alt=""></div></div>
-                      <div class="deal"><span class="ch ch--wa">WhatsApp</span><b>Academia Pulse</b><div class="deal__f"><strong>R$ 6.200</strong><img src="/assets/img/ava/avatar-marina.webp" alt=""></div></div>
-                    </div>
-                    <div class="pipe__col" style="--c:#F59E0B">
-                      <div class="pipe__h"><span>Proposta</span><em>6</em></div>
-                      <div class="deal deal--hot"><span class="ch ch--ind">Indicação</span><b>Lima &amp; Souza Advocacia</b><div class="deal__f"><strong>R$ 18.700</strong><img src="/assets/img/ava/avatar-carlos.webp" alt=""></div></div>
-                      <div class="deal"><span class="ch ch--site">Site</span><b>Mercado Bom Preço</b><div class="deal__f"><strong>R$ 9.800</strong><img src="/assets/img/ava/avatar-rafael.webp" alt=""></div></div>
-                    </div>
-                    <div class="pipe__col" style="--c:#10B981">
-                      <div class="pipe__h"><span>Fechado</span><em>4</em></div>
-                      <div class="deal deal--won"><span class="ch ch--wa">WhatsApp</span><b>Instituto Aprender</b><div class="deal__f"><strong>R$ 24.000</strong><img src="/assets/img/ava/avatar-marina.webp" alt=""></div></div>
-                      <div class="deal deal--won"><span class="ch">E-mail</span><b>Ótica Visão</b><div class="deal__f"><strong>R$ 5.100</strong><img src="/assets/img/ava/avatar-carlos.webp" alt=""></div></div>
-                    </div>
-                  </div>
+        <!-- Painel do administrador -->
+        <div class="cr-dash-wrap reveal" aria-hidden="true">
+          <div class="cr-dash">
+            <div class="cr-dash__top">
+              <img class="cr-av" src="/assets/img/ava/avatar-ana.webp" alt="">
+              <div><small>Painel do administrador</small><b>Programa Formar Mais · Edital 04/2026</b></div>
+              <span class="cr-live">Ao vivo</span>
+            </div>
+            <div class="cr-kpis">
+              <div class="cr-kpi"><small>Inscritos</small><b>1.248</b><em>+86 hoje</em></div>
+              <div class="cr-kpi"><small>Documentos conferidos</small><b>87%</b><em class="is-warn">162 pendentes</em></div>
+              <div class="cr-kpi"><small>Classificados</small><b>320</b><em>de 320 vagas</em></div>
+              <div class="cr-kpi"><small>Frequência média</small><b>91%</b><em>meta 85%</em></div>
+            </div>
+            <div class="cr-dash__grid">
+              <div class="cr-box">
+                <h5>Participantes por polo <span>meta ▏</span></h5>
+                <div class="cr-bars">
+                  <div class="cr-bar" style="--v:92%;--meta:80%"><span>Polo Centro</span><i></i><b>92%</b></div>
+                  <div class="cr-bar" style="--v:84%;--meta:80%"><span>Polo Norte</span><i></i><b>84%</b></div>
+                  <div class="cr-bar is-low" style="--v:61%;--meta:80%"><span>Polo Sul</span><i></i><b>61%</b></div>
+                  <div class="cr-bar" style="--v:88%;--meta:80%"><span>Polo Leste</span><i></i><b>88%</b></div>
+                  <div class="cr-bar" style="--v:79%;--meta:80%"><span>Polo Oeste</span><i></i><b>79%</b></div>
+                </div>
+              </div>
+              <div class="cr-box">
+                <h5>Etapas do edital</h5>
+                <div class="cr-steps">
+                  <div class="cr-st is-done"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i><span>Inscrições</span><small>encerrada</small></div>
+                  <div class="cr-st is-done"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i><span>Documentos</span><small>encerrada</small></div>
+                  <div class="cr-st is-done"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i><span>Classificação</span><small>publicada</small></div>
+                  <div class="cr-st is-now"><i><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2"/></svg></i><span>Acompanhamento</span><small>em curso</small></div>
+                  <div class="cr-st"><i><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/></svg></i><span>Relatório final</span><small>dez.</small></div>
                 </div>
               </div>
             </div>
+            <div class="cr-float cr-float--a"><span class="cr-float__ico is-green"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></span><div><b>Resultado publicado</b><small>320 classificados · 48 em reserva</small></div></div>
+            <div class="cr-float cr-float--b"><span class="cr-float__ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span><div><b>Novo documento</b><small>Diploma · Lívia Martins</small></div></div>
           </div>
-          <div class="fl fl--a"><span class="fl__ico fl__ico--green"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b>Novo lead pelo WhatsApp</b><small>Distribuído para Rafael</small></div></div>
-          <div class="fl fl--b"><span class="fl__ico"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></span><div><b>Proposta aceita</b><small>R$ 24.000 · Instituto Aprender</small></div></div>
         </div>
       </div>
     </section>
 
-    <!-- ========== PROPOSTA ========== -->
-    <section class="section av-vs" id="proposta">
+    <!-- ========== AS 5 FUNÇÕES ========== -->
+    <div class="cr-fns">
+      <div class="container">
+        <nav class="cr-fns__bar reveal" aria-label="O que o CRM faz">
+          <a href="#cadastro"><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><em>01</em><b>Cadastro</b><small>Inscrições e fichas de todos os participantes</small></a>
+          <a href="#documentos"><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span><em>02</em><b>Documentos</b><small>Envio, conferência e arquivo em um só lugar</small></a>
+          <a href="#classificacao"><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span><em>03</em><b>Classificação</b><small>Critérios, pontuação e ranking automático</small></a>
+          <a href="#indicadores"><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span><em>04</em><b>Indicadores</b><small>Metas, frequência e entregas em tempo real</small></a>
+          <a href="#paineis"><span><svg class="cr-ico" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg></span><em>05</em><b>Painéis e acessos</b><small>Cada perfil vê só o que precisa</small></a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="section" id="funcoes">
       <div class="container">
         <div class="section__head reveal">
-          <span class="eyebrow">A proposta</span>
-          <h2 class="section__title">Sai a planilha e o “depois eu vejo”. <span class="text-blue">Entra um processo comercial.</span></h2>
-          <p class="section__sub">O CRM da NEX junta quem entra em contato, o que foi conversado e o próximo passo de cada negócio. Ninguém depende da memória de ninguém.</p>
-        </div>
-        <div class="vs reveal">
-          <div class="vs__col vs__col--old">
-            <span class="vs__tag">Sem CRM</span>
-            <ul>
-              <li>Contatos espalhados em planilhas, cadernos e celulares</li>
-              <li>Mensagem no WhatsApp fica sem resposta e o cliente vai embora</li>
-              <li>Ninguém sabe em que etapa está cada negócio</li>
-              <li>O retorno ao cliente depende da memória do vendedor</li>
-              <li>O resultado só aparece no fim do mês</li>
-            </ul>
-          </div>
-          <div class="vs__mid" aria-hidden="true"><span>vs</span></div>
-          <div class="vs__col vs__col--new">
-            <span class="vs__tag">Com o CRM da NEX</span>
-            <ul>
-              <li><b>Todos os contatos</b> e o histórico de cada um em um só lugar</li>
-              <li><b>WhatsApp, e-mail e site</b> entram direto no funil</li>
-              <li><b>Funil visual</b> com as etapas do seu processo</li>
-              <li><b>Tarefas e lembretes</b> automáticos para cada negócio</li>
-              <li><b>Metas e conversão</b> acompanhadas em tempo real</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== PERFIS ========== -->
-    <section class="section av-roles" id="perfis">
-      <div class="container">
-        <div class="section__head section__head--split reveal">
-          <div>
-            <span class="eyebrow">Na prática</span>
-            <h2 class="section__title">Cada pessoa da equipe vê <span class="text-blue">o que precisa fazer</span></h2>
-          </div>
-          <p class="section__sub">Escolha uma função e veja a tela que ela recebe.</p>
+          <span class="eyebrow">O que o CRM faz</span>
+          <h2 class="section__title">Cinco funções. <span class="text-blue">Um programa sob controle.</span></h2>
+          <p class="section__sub">Tudo o que hoje fica em formulários, e-mails e planilhas separadas passa a acontecer em um só sistema, com a sua marca e as regras do seu edital.</p>
         </div>
 
-        <div class="roles av-tabs reveal">
-          <div class="roles__list" role="tablist" aria-label="Telas do CRM">
-            <button class="role-btn is-active" role="tab" aria-selected="true" aria-controls="cr-gestor" id="crb-gestor"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg>Gestor</button>
-            <button class="role-btn" role="tab" aria-selected="false" aria-controls="cr-vend" id="crb-vend" tabindex="-1"><svg viewBox="0 0 24 24"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Vendedor</button>
-            <button class="role-btn" role="tab" aria-selected="false" aria-controls="cr-atend" id="crb-atend" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Atendimento</button>
-            <button class="role-btn" role="tab" aria-selected="false" aria-controls="cr-auto" id="crb-auto" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Captação e automação</button>
-          </div>
-
-          <!-- Gestor -->
-          <div class="roles__panel is-active" role="tabpanel" id="cr-gestor" aria-labelledby="crb-gestor">
-            <div class="roles__text">
-              <h3>Gestor</h3>
-              <p>Vendas contra a meta, conversão por etapa e desempenho de cada pessoa da equipe, sem montar planilha.</p>
-              <ul class="tags"><li>Metas por vendedor</li><li>Previsão de receita</li><li>Conversão por canal</li></ul>
+        <div class="cr-fn-list">
+          <!-- 01 CADASTRO -->
+          <article class="cr-fn" id="cadastro">
+            <div class="cr-fn__text reveal">
+              <span class="cr-fn__num">01 · Cadastro</span>
+              <h3>Todos os participantes cadastrados do mesmo jeito.</h3>
+              <p>Candidatos, bolsistas, cursistas e membros da equipe preenchem uma inscrição on-line com os campos que o seu edital exige.</p>
+              <ul class="cr-list">
+                <li><span><b>Formulário de inscrição</b> com os campos e as etapas do seu edital</span></li>
+                <li><span><b>Ficha única</b> de cada pessoa, com histórico de tudo o que ela fez no programa</span></li>
+                <li><span><b>Sem duplicidade:</b> CPF e e-mail conferidos no momento da inscrição</span></li>
+              </ul>
             </div>
-            <div class="win" aria-hidden="true">
-              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">crm.suaempresa.com.br/painel</span></div>
-              <div class="ui ui--full">
-                <div class="ui__main">
-                  <div class="ui__head"><div><small>Painel comercial</small><b>Visão geral do mês</b></div><span class="ui__chip">Dezembro de 2026</span><img class="ui__me" src="/assets/img/ava/avatar-ana.webp" alt=""></div>
-                  <div class="kpis">
-                    <div class="kpi"><small>Vendido no mês</small><b>R$ 186 mil</b><em>▲ 22%</em></div>
-                    <div class="kpi"><small>Conversão</small><b>24%</b><em>▲ 3 p.p.</em></div>
-                    <div class="kpi"><small>Ticket médio</small><b>R$ 9,8 mil</b><em>▲ R$ 600</em></div>
-                    <div class="kpi"><small>Ciclo de venda</small><b>18 dias</b><em>▼ 4 dias</em></div>
+            <div class="cr-shot reveal" aria-hidden="true">
+              <div class="cr-card">
+                <div class="cr-card__h"><div><small>Inscrição on-line</small><b>Edital 04/2026 · Tutores</b></div><span class="cr-pill is-blue">Etapa 2 de 4</span></div>
+                <div class="cr-reg">
+                  <div class="cr-form">
+                    <div class="cr-prog"><i class="is-on"></i><i class="is-on"></i><i></i><i></i></div>
+                    <label class="cr-in"><small>Nome completo</small><span>Lívia Martins</span></label>
+                    <label class="cr-in"><small>Município / polo</small><span>Polo Centro</span></label>
+                    <label class="cr-in"><small>Maior titulação</small><span class="is-focus">Mestrado em Educação</span></label>
+                    <label class="cr-in"><small>Anos de docência</small><span>8</span></label>
                   </div>
-                  <div class="ui__grid">
-                    <div class="card">
-                      <div class="card__h"><b>Vendas x meta</b><span class="pill">78% da meta</span></div>
-                      <svg class="chartline" viewBox="0 0 300 100" preserveAspectRatio="none"><defs><linearGradient id="g-crm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563EB" stop-opacity=".28"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></linearGradient></defs><path d="M0 92 C30 86 50 80 80 70 S130 60 160 48 S220 40 250 28 S280 22 300 18 V100 H0Z" fill="url(#g-crm)"/><path class="chartline__l chartline__l--b" d="M0 90 L300 6"/><path class="chartline__l" d="M0 92 C30 86 50 80 80 70 S130 60 160 48 S220 40 250 28 S280 22 300 18"/></svg>
-                    </div>
-                    <div class="card">
-                      <div class="card__h"><b>Funil do mês</b></div>
-                      <div class="fnl">
-                        <div style="--w:100%"><span>Leads</span><span>412</span></div>
-                        <div style="--w:80%"><span>Qualificados</span><span>196</span></div>
-                        <div style="--w:60%"><span>Propostas</span><span>84</span></div>
-                        <div style="--w:42%"><span>Vendas</span><span>19</span></div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="card">
-                    <div class="card__h"><b>Metas por vendedor</b><span class="ui__link">Ver ranking</span></div>
-                    <div class="goal"><span><img src="/assets/img/ava/avatar-marina.webp" alt="">Marina</span><span class="bar bar--green"><i style="--p:96%"></i></span><b>96%</b></div>
-                    <div class="goal"><span><img src="/assets/img/ava/avatar-rafael.webp" alt="">Rafael</span><span class="bar"><i style="--p:81%"></i></span><b>81%</b></div>
-                    <div class="goal"><span><img src="/assets/img/ava/avatar-carlos.webp" alt="">Carlos</span><span class="bar bar--red"><i style="--p:48%"></i></span><b>48%</b></div>
+                  <div class="cr-people">
+                    <span class="cr-mini-h">Últimas inscrições</span>
+                    <div class="cr-person"><img class="cr-av" src="/assets/img/ava/avatar-livia.webp" alt=""><div><b>Lívia Martins</b><small>agora</small></div><span class="cr-pill is-blue">Em curso</span></div>
+                    <div class="cr-person"><img class="cr-av" src="/assets/img/ava/avatar-rafael.webp" alt=""><div><b>Rafael Costa</b><small>há 4 min</small></div><span class="cr-pill is-ok">Completa</span></div>
+                    <div class="cr-person"><img class="cr-av" src="/assets/img/ava/avatar-marina.webp" alt=""><div><b>Marina Souza</b><small>há 12 min</small></div><span class="cr-pill is-ok">Completa</span></div>
+                    <div class="cr-person"><img class="cr-av" src="/assets/img/ava/avatar-carlos.webp" alt=""><div><b>Carlos Mendes</b><small>há 20 min</small></div><span class="cr-pill is-warn">Incompleta</span></div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-
-          <!-- Vendedor -->
-          <div class="roles__panel" role="tabpanel" id="cr-vend" aria-labelledby="crb-vend" hidden>
-            <div class="roles__text">
-              <h3>Vendedor</h3>
-              <p>Abre o CRM e já sabe quem precisa de retorno hoje. Cada negócio mostra o histórico e o próximo passo.</p>
-              <ul class="tags"><li>Tarefas do dia</li><li>Lembretes automáticos</li><li>Propostas em PDF</li></ul>
-            </div>
-            <div class="win" aria-hidden="true">
-              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">crm.suaempresa.com.br/meu-dia</span></div>
-              <div class="ui ui--full">
-                <div class="ui__main">
-                  <div class="ui__head"><div><small>Meu dia</small><b>Bom dia, Rafael!</b></div><span class="pill pill--amber">2 atrasadas</span><img class="ui__me" src="/assets/img/ava/avatar-rafael.webp" alt=""></div>
-                  <div class="ui__grid ui__grid--even">
-                    <div class="card">
-                      <div class="card__h"><b>Tarefas de hoje</b><small>6 tarefas</small></div>
-                      <div class="todo is-done"><i></i><span>Ligar para Clínica Vida</span><small>09:00</small></div>
-                      <div class="todo is-done"><i></i><span>Enviar proposta à Construtora Alfa</span><small>10:30</small></div>
-                      <div class="todo"><i></i><span>Retorno do Mercado Bom Preço</span><small class="late">Atrasada</small></div>
-                      <div class="todo"><i></i><span>Reunião on-line com Academia Pulse</span><small>14:00</small></div>
-                      <div class="todo"><i></i><span>Confirmar contrato da Ótica Visão</span><small>16:00</small></div>
-                      <div class="todo"><i></i><span>Follow-up do Auto Center Rota</span><small class="late">Atrasada</small></div>
-                    </div>
-                    <div class="card">
-                      <div class="card__h"><b>Negócios para avançar</b><span class="ui__link">Ver funil</span></div>
-                      <div class="stu"><img src="/assets/img/ava/avatar-carlos.webp" alt=""><div><b>Construtora Alfa · R$ 36.500</b><span class="bar"><i style="--p:60%"></i></span></div><span class="st st--warn">Proposta</span></div>
-                      <div class="stu"><img src="/assets/img/ava/avatar-julia.webp" alt=""><div><b>Clínica Vida · R$ 8.900</b><span class="bar"><i style="--p:35%"></i></span></div><span class="st">Qualificação</span></div>
-                      <div class="stu"><img src="/assets/img/ava/avatar-livia.webp" alt=""><div><b>Ótica Visão · R$ 5.100</b><span class="bar bar--green"><i style="--p:90%"></i></span></div><span class="st st--ok">Fechando</span></div>
-                      <div class="stu"><img src="/assets/img/ava/avatar-marina.webp" alt=""><div><b>Mercado Bom Preço · R$ 9.800</b><span class="bar bar--red"><i style="--p:20%"></i></span></div><span class="st st--risk">8 dias parado</span></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Atendimento -->
-          <div class="roles__panel" role="tabpanel" id="cr-atend" aria-labelledby="crb-atend" hidden>
-            <div class="roles__text">
-              <h3>Atendimento</h3>
-              <p>WhatsApp, e-mail e formulário do site chegam na mesma caixa, com os dados do cliente ao lado da conversa.</p>
-              <ul class="tags"><li>Caixa de entrada única</li><li>Respostas prontas</li><li>Histórico completo</li></ul>
-            </div>
-            <div class="win" aria-hidden="true">
-              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">crm.suaempresa.com.br/conversas</span></div>
-              <div class="ui ui--full">
-                <div class="ui__main">
-                  <div class="ui__head"><div><small>Conversas</small><b>Caixa de entrada</b></div><span class="pill pill--live"><span class="dot"></span>3 aguardando</span></div>
-                  <div class="inbox">
-                    <div class="inbox__list">
-                      <div class="conv is-on"><img src="/assets/img/ava/avatar-julia.webp" alt=""><div><b>Júlia · Clínica Vida</b><small>Vocês atendem aos sábados?</small></div><em>2</em></div>
-                      <div class="conv"><img src="/assets/img/ava/avatar-carlos.webp" alt=""><div><b>Carlos · Constr. Alfa</b><small>Recebi a proposta, obrigado</small></div></div>
-                      <div class="conv"><img src="/assets/img/ava/avatar-livia.webp" alt=""><div><b>Lívia · Ótica Visão</b><small>Pode mandar o contrato</small></div><em>1</em></div>
-                      <div class="conv"><img src="/assets/img/ava/avatar-marina.webp" alt=""><div><b>Marina · Colégio Horizonte</b><small>Formulário do site</small></div></div>
-                    </div>
-                    <div class="card chatbox">
-                      <div class="ctx">
-                        <div><small>Origem</small><b>WhatsApp</b></div>
-                        <div><small>Etapa</small><b>Qualificação</b></div>
-                        <div><small>Responsável</small><b>Rafael</b></div>
-                      </div>
-                      <div class="chatbox__body">
-                        <span class="bub bub--in">Oi! Vi o anúncio. Vocês atendem aos sábados?</span>
-                        <span class="bub bub--out">Olá, Júlia! Atendemos sim, das 8h às 12h. Posso te enviar os planos?</span>
-                        <span class="bub bub--in">Pode sim, por favor 😊</span>
-                        <span class="bub bub--out bub--file"><span class="file file--pdf">PDF</span>proposta-clinica-vida.pdf</span>
-                      </div>
-                      <div class="chatbox__input">Escreva ou use uma resposta pronta…<i></i></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Captação e automação -->
-          <div class="roles__panel" role="tabpanel" id="cr-auto" aria-labelledby="crb-auto" hidden>
-            <div class="roles__text">
-              <h3>Captação e automação</h3>
-              <p>Formulários e campanhas alimentam o funil, e as regras fazem o trabalho repetitivo: distribuir, avisar e cobrar retorno.</p>
-              <ul class="tags"><li>Formulários de captura</li><li>Distribuição de leads</li><li>Mensagens automáticas</li></ul>
-            </div>
-            <div class="win" aria-hidden="true">
-              <div class="win__bar"><i></i><i></i><i></i><span class="win__url">crm.suaempresa.com.br/automacoes</span></div>
-              <div class="ui ui--full">
-                <div class="ui__main">
-                  <div class="ui__head"><div><small>Automações</small><b>Quando chega um lead novo</b></div><span class="sw is-on"></span></div>
-                  <div class="ui__grid ui__grid--even">
-                    <div class="card">
-                      <div class="card__h"><b>Regra ativa</b><small>Executada 412 vezes</small></div>
-                      <div class="flow">
-                        <div class="flow__n flow__n--trig"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Lead novo pelo site ou WhatsApp</div><i></i>
-                        <div class="flow__n"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Distribui para o próximo vendedor</div><i></i>
-                        <div class="flow__n"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Envia boas-vindas no WhatsApp</div><i></i>
-                        <div class="flow__n"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Sem retorno em 24h? Avisa o gestor</div><i></i>
-                        <div class="flow__n flow__n--ok"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg>Tarefa criada no funil</div>
-                      </div>
-                    </div>
-                    <div class="card">
-                      <div class="card__h"><b>Formulários e campanhas</b><span class="ui__link">Criar novo</span></div>
-                      <div class="camp"><span><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span><div><b>Orçamento pelo site</b><small>Formulário · 18% de conversão</small></div><strong>214</strong></div>
-                      <div class="camp"><span><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b>Campanha de fim de ano</b><small>WhatsApp · 62% de leitura</small></div><strong>1.380</strong></div>
-                      <div class="camp"><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><b>Reativação de clientes</b><small>E-mail · 31% de abertura</small></div><strong>860</strong></div>
-                      <div class="camp"><span><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span><div><b>Inscrições Processo Seletivo 2027</b><small>Formulário · 482 inscritos</small></div><strong>482</strong></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== SEGMENTOS ========== -->
-    <section class="section" id="segmentos">
-      <div class="container">
-        <div class="section__head section__head--split reveal">
-          <div>
-            <span class="eyebrow">Para quem é</span>
-            <h2 class="section__title">Um CRM para quem vende, atende <span class="text-blue">ou capta</span></h2>
-          </div>
-          <p class="section__sub">As etapas, os campos e os relatórios são configurados para a realidade do seu negócio.</p>
-        </div>
-        <div class="segs">
-          <article class="seg reveal">
-            <span class="seg__ico"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
-            <h3>Empresas de serviços</h3>
-            <p>Orçamentos, propostas e contratos acompanhados do primeiro contato à renovação.</p>
           </article>
-          <article class="seg reveal">
-            <span class="seg__ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg></span>
-            <h3>Comércio e vendas B2B</h3>
-            <p>Carteira de clientes, recompra, tabela de preços e metas por vendedor.</p>
+
+          <!-- 02 DOCUMENTOS -->
+          <article class="cr-fn" id="documentos">
+            <div class="cr-fn__text reveal">
+              <span class="cr-fn__num">02 · Documentos</span>
+              <h3>Documentos conferidos e guardados, não perdidos no e-mail.</h3>
+              <p>Cada pessoa envia os arquivos pelo próprio cadastro. A equipe confere, aprova ou pede correção, e tudo fica arquivado na ficha.</p>
+              <ul class="cr-list">
+                <li><span><b>Lista de documentos</b> definida por edital ou por perfil</span></li>
+                <li><span><b>Conferência</b> com aprovar, recusar e motivo, avisando a pessoa na hora</span></li>
+                <li><span><b>Arquivo organizado</b> e pronto para auditoria e prestação de contas</span></li>
+              </ul>
+            </div>
+            <div class="cr-shot reveal" aria-hidden="true">
+              <div class="cr-card">
+                <div class="cr-card__h"><img class="cr-av" src="/assets/img/ava/avatar-carlos.webp" alt=""><div><small>Conferência de documentos</small><b>Carlos Mendes · Tutor</b></div><span class="cr-pill is-warn">1 pendência</span></div>
+                <div class="cr-docs">
+                  <div class="cr-doc"><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h3"/></svg></span><div><b>Documento de identidade</b><small>rg-carlos.pdf · 1,2 MB</small></div><span class="cr-pill is-ok">Aprovado</span></div>
+                  <div class="cr-doc"><span><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span><div><b>Diploma de graduação</b><small>diploma.pdf · 2,4 MB</small></div><span class="cr-pill is-ok">Aprovado</span></div>
+                  <div class="cr-doc is-bad"><span><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11"/></svg></span><div><b>Comprovante de residência</b><small>Recusado: imagem ilegível · aviso enviado</small></div><span class="cr-pill is-bad">Corrigir</span></div>
+                  <div class="cr-doc"><span><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span><div><b>Declaração de vínculo</b><small>declaracao.pdf · enviado hoje</small></div><span class="cr-pill">Em análise</span></div>
+                </div>
+                <div class="cr-meter"><span>Documentação do edital</span><i style="--v:87%"></i><b>87%</b></div>
+              </div>
+            </div>
           </article>
-          <article class="seg reveal">
-            <span class="seg__ico"><svg viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span>
-            <h3>Instituições de ensino</h3>
-            <p>Captação de alunos, editais, inscrições, documentos e matrícula no mesmo funil.</p>
+
+          <!-- 03 CLASSIFICAÇÃO -->
+          <article class="cr-fn" id="classificacao">
+            <div class="cr-fn__text reveal">
+              <span class="cr-fn__num">03 · Classificação</span>
+              <h3>Critérios claros e ranking calculado pelo sistema.</h3>
+              <p>Você define os critérios e os pesos do edital. Os avaliadores lançam as notas e o sistema soma, desempata e monta a classificação.</p>
+              <ul class="cr-list">
+                <li><span><b>Critérios com peso</b> e regras de desempate do edital</span></li>
+                <li><span><b>Avaliadores</b> pontuam apenas os candidatos que receberam</span></li>
+                <li><span><b>Resultado e lista de espera</b> prontos para publicar e exportar</span></li>
+              </ul>
+            </div>
+            <div class="cr-shot reveal" aria-hidden="true">
+              <div class="cr-card">
+                <div class="cr-card__h"><div><small>Classificação preliminar</small><b>Tutores · Polo Centro · 4 vagas</b></div><span class="cr-pill is-blue">Atualizado agora</span></div>
+                <div class="cr-crit"><span>Titulação <em>40%</em></span><span>Experiência <em>35%</em></span><span>Entrevista <em>25%</em></span></div>
+                <div class="cr-rank">
+                  <div class="cr-rank__r cr-rank__r--h"><span>#</span><span>Candidato</span><span style="text-align:right">Pontos</span><span style="text-align:right">Situação</span></div>
+                  <div class="cr-rank__r is-top"><em>1</em><span><img src="/assets/img/ava/avatar-livia.webp" alt="">Lívia Martins</span><b>92,5</b><span class="cr-pill is-ok">Classificada</span></div>
+                  <div class="cr-rank__r is-top"><em>2</em><span><img src="/assets/img/ava/avatar-rafael.webp" alt="">Rafael Costa</span><b>88,0</b><span class="cr-pill is-ok">Classificado</span></div>
+                  <div class="cr-rank__r is-top"><em>3</em><span><img src="/assets/img/ava/avatar-marina.webp" alt="">Marina Souza</span><b>85,5</b><span class="cr-pill is-ok">Classificada</span></div>
+                  <div class="cr-rank__r is-top"><em>4</em><span><img src="/assets/img/ava/avatar-julia.webp" alt="">Júlia Lima</span><b>81,0</b><span class="cr-pill is-ok">Classificada</span></div>
+                  <div class="cr-rank__r is-cut"><em>5</em><span><img src="/assets/img/ava/avatar-carlos.webp" alt="">Carlos Mendes</span><b>79,5</b><span class="cr-pill is-warn">Reserva</span></div>
+                  <div class="cr-rank__r"><em>6</em><span><img src="/assets/img/ava/avatar-ana.webp" alt="">Ana Ribeiro</span><b>74,0</b><span class="cr-pill is-warn">Reserva</span></div>
+                </div>
+              </div>
+            </div>
           </article>
-          <article class="seg reveal">
-            <span class="seg__ico"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
-            <h3>Saúde e bem-estar</h3>
-            <p>Clínicas, consultórios e academias: agendamentos, retornos e pacotes em dia.</p>
+
+          <!-- 04 INDICADORES -->
+          <article class="cr-fn" id="indicadores">
+            <div class="cr-fn__text reveal">
+              <span class="cr-fn__num">04 · Indicadores</span>
+              <h3>O programa acompanhado em tempo real, não no fim do semestre.</h3>
+              <p>Frequência, entregas e metas aparecem por polo, por turma e por pessoa. Quem está abaixo da meta é sinalizado antes que vire problema.</p>
+              <ul class="cr-list">
+                <li><span><b>Metas do programa</b> comparadas com o realizado, mês a mês</span></li>
+                <li><span><b>Frequência e entregas</b> da equipe ou dos cursistas</span></li>
+                <li><span><b>Alertas</b> de quem está abaixo da meta ou com pendências</span></li>
+              </ul>
+            </div>
+            <div class="cr-shot reveal" aria-hidden="true">
+              <div class="cr-card">
+                <div class="cr-card__h"><div><small>Indicadores do programa</small><b>Formar Mais · 2º semestre</b></div><span class="cr-live">Ao vivo</span></div>
+                <div class="cr-ind">
+                  <div class="cr-kpi"><small>Frequência</small><b>91%</b><em>meta 85%</em></div>
+                  <div class="cr-kpi"><small>Entregas no prazo</small><b>78%</b><em class="is-warn">meta 80%</em></div>
+                  <div class="cr-kpi"><small>Evasão</small><b>4,2%</b><em>meta &lt; 8%</em></div>
+                </div>
+                <div class="cr-legend"><span><i></i>Cursistas ativos</span><span><i class="is-meta"></i>Meta</span></div>
+                <div class="cr-chart">
+                  <svg viewBox="0 0 400 120" preserveAspectRatio="none">
+                    <defs><linearGradient id="crArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563EB" stop-opacity=".22"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></linearGradient></defs>
+                    <path d="M0 30H400" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 5" fill="none" vector-effect="non-scaling-stroke"/>
+                    <path d="M0 96 L67 74 L133 62 L200 44 L267 36 L333 24 L400 20 L400 120 L0 120Z" fill="url(#crArea)"/>
+                    <path d="M0 96 L67 74 L133 62 L200 44 L267 36 L333 24 L400 20" stroke="#2563EB" stroke-width="2.5" fill="none" vector-effect="non-scaling-stroke"/>
+                  </svg>
+                </div>
+                <div class="cr-bars">
+                  <div class="cr-bar" style="--v:96%;--meta:85%"><span>Turma A</span><i></i><b>96%</b></div>
+                  <div class="cr-bar" style="--v:90%;--meta:85%"><span>Turma B</span><i></i><b>90%</b></div>
+                  <div class="cr-bar is-low" style="--v:72%;--meta:85%"><span>Turma C</span><i></i><b>72%</b></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 PAINÉIS E ACESSOS -->
+          <article class="cr-fn" id="paineis">
+            <div class="cr-fn__text reveal">
+              <span class="cr-fn__num">05 · Painéis e acessos</span>
+              <h3>O administrador vê tudo. Cada perfil vê só o que precisa.</h3>
+              <p>A gestão tem painéis com o programa inteiro. Coordenadores, avaliadores e participantes entram com acessos próprios, e cada ação fica registrada.</p>
+              <ul class="cr-list">
+                <li><span><b>Painéis do administrador</b> com todos os editais, polos e equipes</span></li>
+                <li><span><b>Perfis de acesso</b> definidos por função, polo ou edital</span></li>
+                <li><span><b>Histórico de ações</b> e relatórios em PDF e Excel</span></li>
+              </ul>
+            </div>
+            <div class="cr-shot reveal" aria-hidden="true">
+              <div class="cr-card">
+                <div class="cr-card__h"><div><small>Configurações</small><b>Perfis de acesso</b></div><span class="cr-pill is-blue">4 perfis</span></div>
+                <div class="cr-perm">
+                  <div class="cr-perm__r cr-perm__r--h"><span>Perfil</span><span>Cadastrar</span><span>Avaliar</span><span>Painéis</span><span>Exportar</span></div>
+                  <div class="cr-perm__r"><b style="--c:#2563EB"><i></i>Administrador</b><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span></div>
+                  <div class="cr-perm__r"><b style="--c:#7DD3FC"><i></i>Coordenação</b><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span></div>
+                  <div class="cr-perm__r"><b style="--c:#F59E0B"><i></i>Avaliador</b><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span><span><i class="cr-yes"><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-9"/></svg></i></span><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span></div>
+                  <div class="cr-perm__r"><b style="--c:#10B981"><i></i>Participante</b><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span><span><i class="cr-no"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></i></span></div>
+                </div>
+                <div class="cr-log">
+                  <span class="cr-mini-h">Histórico</span>
+                  <p><em>14:32</em><span><b>Ana Ribeiro</b> publicou o resultado do Edital 04/2026</span></p>
+                  <p><em>11:05</em><span><b>Rafael Costa</b> avaliou 12 candidatos do Polo Norte</span></p>
+                  <p><em>09:48</em><span><b>Marina Souza</b> exportou o relatório de frequência</span></p>
+                </div>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ========== RECURSOS COMPLETOS ========== -->
-    <section class="section av-all" id="recursos">
+    <!-- ========== ONDE SE APLICA ========== -->
+    <section class="section cr-uses-sec" id="aplicacoes">
       <div class="container">
-        <div class="section__head section__head--split section__head--light reveal">
-          <div>
-            <span class="eyebrow eyebrow--dark">Recursos</span>
-            <h2 class="section__title">Tudo o que vem <span class="hl-light">no seu CRM</span></h2>
-          </div>
-          <p class="section__sub">Organizados em quatro frentes, prontos para configurar no seu processo.</p>
+        <div class="section__head reveal">
+          <span class="eyebrow">Onde se aplica</span>
+          <h2 class="section__title">Feito para quem administra <span class="text-blue">programas da área educacional</span></h2>
         </div>
-        <div class="feat">
-          <div class="feat__col reveal">
-            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3zM9 3v18M15 3v18"/></svg></span>
-            <h3>Vendas</h3>
-            <ul><li>Funil visual com etapas próprias</li><li>Vários funis (vendas, pós-venda, captação)</li><li>Propostas e orçamentos em PDF</li><li>Produtos e tabela de preços</li><li>Previsão de receita</li></ul>
+        <div class="cr-uses">
+          <div class="cr-use reveal">
+            <span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
+            <h3>Editais e processos seletivos</h3>
+            <p>Da inscrição ao resultado final, com documentos e recursos registrados.</p>
+            <ul><li>Seleção de bolsistas</li><li>Contratação de tutores e formadores</li><li>Vagas em cursos e programas</li></ul>
           </div>
-          <div class="feat__col reveal">
-            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
-            <h3>Relacionamento</h3>
-            <ul><li>Cadastro de contatos e empresas</li><li>Histórico completo de cada cliente</li><li>WhatsApp e e-mail integrados</li><li>Etiquetas e segmentação</li><li>Pós-venda e renovação</li></ul>
+          <div class="cr-use reveal">
+            <span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span>
+            <h3>Programas de formação</h3>
+            <p>Cursistas, turmas e polos acompanhados do início à certificação.</p>
+            <ul><li>Formação de professores</li><li>Cursos de extensão</li><li>Programas de alfabetização</li></ul>
           </div>
-          <div class="feat__col reveal">
-            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
-            <h3>Automação</h3>
-            <ul><li>Distribuição automática de leads</li><li>Tarefas e lembretes de retorno</li><li>Mensagens automáticas por etapa</li><li>Formulários de captura para o site</li><li>Alertas de negócio parado</li></ul>
+          <div class="cr-use reveal">
+            <span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+            <h3>Equipes e bolsistas</h3>
+            <p>Quem faz parte, o que entregou e como está cada membro da equipe.</p>
+            <ul><li>Frequência e relatórios mensais</li><li>Entregas e metas individuais</li><li>Documentação de cada bolsista</li></ul>
           </div>
-          <div class="feat__col reveal">
-            <span class="feat__ico"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span>
-            <h3>Gestão</h3>
-            <ul><li>Painéis, metas e ranking</li><li>Conversão por canal e campanha</li><li>Perfis e permissões</li><li>Importação de planilhas</li><li>Integrações e API</li><li>Backups e LGPD</li></ul>
+          <div class="cr-use reveal">
+            <span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span>
+            <h3>Secretarias e redes de ensino</h3>
+            <p>Vários programas, escolas e municípios em um só painel de gestão.</p>
+            <ul><li>Programas estaduais e municipais</li><li>Indicadores por escola e polo</li><li>Relatórios para prestação de contas</li></ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ========== IMPLANTAÇÃO ========== -->
-    <section class="section process" id="implantacao">
+    <!-- ========== CICLO ========== -->
+    <section class="section cr-cycle-sec" id="ciclo">
       <div class="container">
-        <div class="section__head section__head--split reveal">
-          <div>
-            <span class="eyebrow">Implantação</span>
-            <h2 class="section__title">Do seu processo atual ao CRM <span class="text-blue">funcionando</span></h2>
-          </div>
-          <p class="section__sub">Começamos entendendo como a sua equipe vende hoje. O CRM é configurado em cima disso.</p>
+        <div class="section__head reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2 class="section__title">Um ciclo completo, do edital à prestação de contas</h2>
+          <p class="section__sub">Cada etapa acontece no mesmo sistema, com os dados da etapa anterior.</p>
         </div>
-        <ol class="steps reveal">
-          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.6-4.6M7.5 13l2-2 1.8 1.4L14.5 9"/></svg></span><span class="step__n">01</span><h3>Diagnóstico</h3><p>Mapeamos o processo comercial e os canais.</p></li>
-          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 12h3M18 12h3M12 3v3M12 18v3"/></svg></span><span class="step__n">02</span><h3>Configuração</h3><p>Funis, etapas, campos, usuários e regras.</p></li>
-          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg></span><span class="step__n">03</span><h3>Importação</h3><p>Contatos e negócios das suas planilhas.</p></li>
-          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M2 3h20M4 3v11a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V3M12 15v4M8 21l4-2 4 2M8 11l3-3 2 2 3-3"/></svg></span><span class="step__n">04</span><h3>Treinamento</h3><p>Equipe comercial, atendimento e gestores.</p></li>
-          <li class="step"><span class="step__ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span class="step__n">05</span><h3>Suporte</h3><p>Acompanhamento e ajustes contínuos.</p></li>
+        <ol class="cr-cycle reveal">
+          <li><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span><b>Publicar</b><small>Edital, vagas, critérios e prazos configurados</small></li>
+          <li><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><b>Inscrever</b><small>Formulário on-line e ficha de cada pessoa</small></li>
+          <li><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><b>Conferir</b><small>Documentos aprovados ou devolvidos para correção</small></li>
+          <li><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/></svg></span><b>Classificar</b><small>Pontuação, ranking e resultado publicado</small></li>
+          <li><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-3 3 2 5-6"/></svg></span><b>Acompanhar</b><small>Frequência, entregas e metas da equipe</small></li>
+          <li><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg></span><b>Prestar contas</b><small>Relatórios prontos em PDF e Excel</small></li>
         </ol>
+        <div class="cr-audit reveal">
+          <span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <p><b>Tudo registrado:</b> quem fez, o quê e quando. Dados protegidos conforme a LGPD, com acesso controlado por perfil.</p>
+        </div>
       </div>
     </section>
 
-    <!-- ========== SOB MEDIDA ========== -->
-    <section class="section av-custom" id="sob-medida">
+    <!-- ========== CONECTA COM ========== -->
+    <section class="section" id="integracao">
       <div class="container">
-        <div class="custom reveal">
-          <div class="custom__text">
-            <span class="eyebrow eyebrow--dark">Conecta com o que você já usa</span>
-            <h2>O CRM conversa com os seus sistemas. <span class="hl-light">E o que faltar, a gente desenvolve.</span></h2>
-            <p>Integramos o CRM ao site, ao financeiro e aos sistemas que a sua empresa já usa, e criamos funções sob medida para o seu processo.</p>
-            <a href="#contato" class="btn btn--light">Contar o meu desafio <svg viewBox="0 0 24 24" class="ico"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-          <ul class="custom__ideas">
-            <li><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><div><b>WhatsApp da empresa</b><small>Conversas registradas no histórico do cliente</small></div></li>
-            <li><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><div><b>ERP e financeiro</b><small>Venda fechada vira pedido, nota ou cobrança</small></div></li>
-            <li><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20"/></svg><div><b>Site e landing pages</b><small>Formulários caindo direto no funil</small></div></li>
-            <li><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><div><b>Gestão Escolar e AVA</b><small>Candidato aprovado vira aluno matriculado</small></div></li>
-          </ul>
+        <div class="section__head reveal">
+          <span class="eyebrow">Integração</span>
+          <h2 class="section__title">Funciona sozinho ou <span class="text-blue">junto com as outras soluções NEX</span></h2>
+        </div>
+        <div class="cr-link reveal">
+          <a href="/solucoes/ava"><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M2 7l10-4 10 4-10 4L2 7z"/><path d="M6 9v5c0 1.7 2.7 3 6 3s6-1.3 6-3V9"/></svg></span><div><b>AVA Institucional</b><small>Classificados entram direto nos cursos e a frequência volta para os indicadores.</small></div></a>
+          <a href="/solucoes/gestao-escolar"><span><svg class="cr-ico" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span><div><b>Gestão Escolar</b><small>Programas da rede usam o mesmo cadastro de escolas, turmas e alunos.</small></div></a>
+          <a href="/#sob-medida"><span><svg class="cr-ico" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2.5"/><path d="M2 8h20M10 12l-2.5 2.5L10 17M14 12l2.5 2.5L14 17"/></svg></span><div><b>Sob medida</b><small>Regras específicas do seu edital e integração com outros sistemas.</small></div></a>
         </div>
       </div>
     </section>
@@ -452,13 +379,12 @@
           <h2 class="section__title">Tire as suas <span class="text-blue">dúvidas</span></h2>
         </div>
         <div class="faq reveal">
-          <details><summary>O CRM é só para instituições de ensino?</summary><p>Não. Ele atende qualquer empresa que vende, atende ou capta clientes: serviços, comércio, saúde, instituições de ensino e outras. As etapas, os campos e os relatórios são configurados para o seu negócio.</p></details>
-          <details><summary>Funciona com o WhatsApp da minha empresa?</summary><p>Sim. As conversas do WhatsApp entram na caixa de entrada do CRM e ficam registradas no histórico do cliente. A forma de conexão é definida na implantação, de acordo com o volume de mensagens da sua equipe.</p></details>
-          <details><summary>Posso trazer os contatos que já tenho em planilhas?</summary><p>Sim. Na implantação importamos contatos, empresas e negócios em andamento a partir das suas planilhas ou do sistema que você usa hoje.</p></details>
-          <details><summary>Consigo mudar as etapas do funil depois?</summary><p>Sim. Etapas, campos, motivos de perda e regras de automação podem ser ajustados a qualquer momento, sem perder o histórico.</p></details>
-          <details><summary>Como é cobrado?</summary><p>Pela quantidade de usuários e pelos recursos contratados, como canais de mensagem e integrações. Montamos a proposta depois de uma conversa rápida sobre o seu cenário.</p></details>
-          <details><summary>Funciona no celular?</summary><p>Sim. O CRM funciona no navegador do computador, do tablet e do celular, sem instalar nada.</p></details>
-          <details><summary>Os dados dos meus clientes ficam seguros?</summary><p>Os dados ficam isolados por empresa, com backups automáticos, acesso controlado por perfil, conexão criptografada e tratamento conforme a LGPD.</p></details>
+          <details><summary>Para quem é o CRM Institucional?</summary><p>Para quem administra programas da área educacional: secretarias de educação, instituições de ensino, universidades, institutos e fundações que gerem editais, programas de formação, bolsistas ou equipes.</p></details>
+          <details><summary>O meu edital tem regras próprias. O sistema se adapta?</summary><p>Sim. Campos da inscrição, documentos exigidos, critérios, pesos, desempates e etapas são configurados para cada edital. Regras muito específicas podem ser desenvolvidas sob medida.</p></details>
+          <details><summary>Dá para gerir mais de um edital ou programa ao mesmo tempo?</summary><p>Sim. Cada edital ou programa tem as suas etapas, equipes e indicadores, e o administrador acompanha todos no mesmo painel.</p></details>
+          <details><summary>Os participantes precisam instalar alguma coisa?</summary><p>Não. Inscrição, envio de documentos e acompanhamento funcionam pelo navegador do computador ou do celular.</p></details>
+          <details><summary>Consigo trazer os dados que já tenho em planilhas?</summary><p>Sim. Na implantação importamos participantes, equipes e históricos a partir das suas planilhas ou do sistema que você usa hoje.</p></details>
+          <details><summary>Como ficam a segurança e a LGPD?</summary><p>Os dados ficam isolados por instituição, com backups automáticos, conexão criptografada, acesso por perfil e registro de cada ação feita no sistema.</p></details>
         </div>
       </div>
     </section>
@@ -467,8 +393,8 @@
     <section class="contact" id="contato">
       <div class="container contact__inner">
         <div class="contact__text reveal">
-          <h2>Vamos organizar o seu comercial?</h2>
-          <p>Agende uma demonstração gratuita: mostramos o CRM com um funil parecido com o seu e montamos a proposta.</p>
+          <h2>Vamos organizar o seu programa?</h2>
+          <p>Conte como funciona o seu edital ou programa. Mostramos o CRM configurado com um cenário parecido com o seu.</p>
           <ul class="contact__list">
             <li><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:contato@nextecnologias.com.br">contato@nextecnologias.com.br</a></li>
             <li><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a></li>
@@ -479,35 +405,34 @@
         <form class="form reveal" id="contact-form" method="post" action="/" novalidate>
           <label class="field"><span>Nome completo *</span><input type="text" name="nome" required placeholder="Digite seu nome"></label>
           <div class="form__row">
-            <label class="field"><span>E-mail *</span><input type="email" name="email" required placeholder="voce@empresa.com.br"></label>
+            <label class="field"><span>E-mail *</span><input type="email" name="email" required placeholder="voce@instituicao.gov.br"></label>
             <label class="field"><span>Telefone / WhatsApp *</span><input type="tel" name="telefone" required placeholder="(00) 00000-0000"></label>
           </div>
           <div class="form__row">
-            <label class="field"><span>Empresa / Instituição *</span><input type="text" name="instituicao" required placeholder="Nome da empresa"></label>
+            <label class="field"><span>Instituição *</span><input type="text" name="instituicao" required placeholder="Nome da instituição"></label>
             <label class="field"><span>Cidade / UF</span><input type="text" name="cidade" placeholder="Sua cidade"></label>
           </div>
           <div class="form__row">
-            <label class="field"><span>Segmento</span>
+            <label class="field"><span>Tipo de instituição</span>
               <select name="tipo">
                 <option value="">Selecione</option>
-                <option value="servicos">Empresa de serviços</option>
-                <option value="comercio">Comércio / vendas</option>
-                <option value="saude">Saúde e bem-estar</option>
-                <option value="escolas">Instituição de ensino</option>
-                <option value="publico">Órgão público</option>
+                <option value="publico">Secretaria de educação / órgão público</option>
+                <option value="escolas">Escola ou rede de ensino</option>
+                <option value="superior">Universidade ou instituto federal</option>
+                <option value="terceiro-setor">Fundação, instituto ou ONG</option>
                 <option value="outro">Outro</option>
               </select>
             </label>
-            <label class="field"><span>Tamanho da equipe</span>
+            <label class="field"><span>O que você quer gerir</span>
               <select name="interesse">
-                <option value="CRM">Ainda não sei</option>
-                <option value="CRM · até 5 usuários">Até 5 pessoas</option>
-                <option value="CRM · 6 a 20 usuários">De 6 a 20 pessoas</option>
-                <option value="CRM · mais de 20 usuários">Mais de 20 pessoas</option>
+                <option value="CRM Institucional">Ainda não sei</option>
+                <option value="CRM Institucional · Edital ou processo seletivo">Edital ou processo seletivo</option>
+                <option value="CRM Institucional · Programa de formação">Programa de formação</option>
+                <option value="CRM Institucional · Equipe ou bolsistas">Equipe ou bolsistas</option>
               </select>
             </label>
           </div>
-          <label class="field"><span>Mensagem</span><textarea name="mensagem" rows="3" placeholder="Como a sua equipe vende e atende hoje?"></textarea></label>
+          <label class="field"><span>Mensagem</span><textarea name="mensagem" rows="3" placeholder="Quantas pessoas participam e como vocês controlam hoje?"></textarea></label>
           <input type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
 
           <label class="check"><input type="checkbox" name="lgpd" required> <span>Concordo com o tratamento dos meus dados conforme a Política de Privacidade.</span></label>
@@ -528,9 +453,9 @@
             <img class="logo__mark" src="/assets/img/nex-simbolo.png" alt="" width="38" height="38">
             <span class="logo__text">NEX<small>Tecnologias</small></span>
           </a>
-          <p class="footer__about">AVA, CRM, gestão escolar e sistemas sob medida para instituições e empresas.</p>
+          <p class="footer__about">AVA, CRM institucional, gestão escolar e sistemas sob medida para a educação e instituições.</p>
         </div>
-        <div><h4>Soluções</h4><a href="/solucoes/ava">AVA Institucional</a><a href="/solucoes/crm">CRM</a><a href="/solucoes/gestao-escolar">Gestão Escolar</a><a href="/#sob-medida">Sistemas sob medida</a></div>
+        <div><h4>Soluções</h4><a href="/solucoes/ava">AVA Institucional</a><a href="/solucoes/crm">CRM Institucional</a><a href="/solucoes/gestao-escolar">Gestão Escolar</a><a href="/#sob-medida">Sistemas sob medida</a></div>
         <div><h4>Empresa</h4><a href="/#diferenciais">Diferenciais</a><a href="/#como-trabalhamos">Como trabalhamos</a><a href="/entrar">Área do cliente</a></div>
         <div><h4>Legal</h4><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
         <div class="footer__contact"><h4>Contato</h4><a href="mailto:contato@nextecnologias.com.br">contato@nextecnologias.com.br</a><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp (00) 00000-0000</a><span>Cidade – UF</span><span>Seg. a sex., 8h às 18h</span></div>
@@ -541,7 +466,7 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20CRM%20da%20NEX." class="fab" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20CRM%20Institucional%20da%20NEX." class="fab" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg>
   </a>
 
